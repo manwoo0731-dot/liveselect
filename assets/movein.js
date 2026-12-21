@@ -76,10 +76,14 @@
         window.LIVESELECT_goApply('package');
         return;
       }
-      var chip = document.getElementById('chip-package');
-      if (chip) chip.checked = true;
-      var apply = document.getElementById('apply');
-      if (apply) apply.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      /* movein.html(별도 페이지)에서는 메인 상담 창구로 이동하며 패키지 칩이 자동 선택됩니다. */
+      if (document.getElementById('chip-package')) {
+        document.getElementById('chip-package').checked = true;
+        var apply = document.getElementById('apply');
+        if (apply) apply.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
+      window.location.href = 'index.html?interest=package#apply';
     });
   }
 })();

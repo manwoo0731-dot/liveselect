@@ -1,21 +1,22 @@
 # 리브셀렉트 LIVESELECT
 
-> 집은 Buy(사는 것)가 아니라 Live(사는 것)입니다. 실거주·선착순 분양 조건·세금·수수료까지 한눈에 비교하는 아파트 큐레이션 포털입니다.
+> 집은 Buy(사는 것)가 아니라 Live(사는 것)입니다. 실거주 아파트·분양 현장을 권역별로 고르고, 세금·비용 계산과 입주 준비까지 한곳에서 확인하는 큐레이션 포털입니다.
 
 ## 주요 페이지
-- 홈: https://manwoo0731-dot.github.io/liveselect/
+- 홈 (현장 고르기): https://manwoo0731-dot.github.io/liveselect/
 - 세금·수수료 계산기: https://manwoo0731-dot.github.io/liveselect/calculators.html
   - 취득세 계산기: https://manwoo0731-dot.github.io/liveselect/calculators.html#acq
   - 양도소득세 계산기: https://manwoo0731-dot.github.io/liveselect/calculators.html#transfer
   - 중개수수료(복비) 계산기: https://manwoo0731-dot.github.io/liveselect/calculators.html#broker
   - 분양권 전매 실수령액: https://manwoo0731-dot.github.io/liveselect/calculators.html#resale
+- 입주 9단계 원스탑 체크리스트: https://manwoo0731-dot.github.io/liveselect/movein.html
 - 현장 데이터(JSON): https://manwoo0731-dot.github.io/liveselect/assets/sites.json
 
 ## 서비스 요약
-- 실거주 관점의 아파트·미분양 현장 큐레이션 (권역·유형 필터, 상세 모달)
+- 메인은 실거주 아파트·미분양 현장 고르기(권역·유형 필터, 상세 모달)가 중심입니다.
+- 1:1 주거·청약·대출 상담 창구: 현장·미분양 추천, 주담대·대출 규제 상담, 청약 자격·일정 상담, 입주 원스탑 패키지 (현재 접수 연결 준비 중)
 - 세금·수수료 계산기 4종 (2026년 12월 현행 지방세법·소득세법·공인중개사법 시행규칙 기준, 모의 계산)
 - 아파트 입주 원스탑 준비 체크리스트 9단계 (대출·잔금 → 사전점검 → 가전 옵션 → 부분 인테리어 → 줄눈·탄성코트 → 입주청소 → 이사 → 가구·커튼 → 인터넷·TV)
-- 1:1 상담 신청 폼 (현재 접수 연결 준비 중)
 
 ## 등록 현장
 - 파크레스트 해남 (전남 해남) — 공식 홈페이지: https://parkresthaenam.co.kr/

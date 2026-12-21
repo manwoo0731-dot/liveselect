@@ -77,6 +77,15 @@
     renderChips();
     renderFilter();
     bindForm();
+
+    /* movein.html 등에서 index.html?interest=package#apply 로 이동한 경우 해당 칩 자동 선택 */
+    var m = /[?&]interest=([^&]+)/.exec(window.location.search);
+    if (m) {
+      var key = decodeURIComponent(m[1]);
+      if (document.getElementById('chip-' + key)) {
+        window.setTimeout(function () { goApply(key); }, 60);
+      }
+    }
   }
 
   function countByRegion(key) {
@@ -378,7 +387,10 @@
      Apply form (UI template; connects when FORM_ENDPOINT is set)
      ------------------------------------------------------------------- */
   var EXTRA_INTERESTS = [
-    { id: 'package', name: '입주 원스탑 패키지 상담', note: '입주 준비 9종' }
+    { id: 'recommend', name: '현장·미분양 추천', note: '조건 맞춤' },
+    { id: 'loan', name: '주담대·대출 규제 상담', note: '한도·규제' },
+    { id: 'cheongyak', name: '청약 자격·일정 상담', note: '자격·일정' },
+    { id: 'package', name: '입주 원스탑 패키지', note: '입주 9종' }
   ];
 
   function renderChips() {
@@ -484,7 +496,7 @@
 
       function showSuccess() {
         summary.innerHTML = '';
-        [['성명', nameVal], ['연락처', phoneVal], ['관심 현장', picks.length ? picks.join(', ') : '상담 희망']].forEach(function (row) {
+        [['성명', nameVal], ['연락처', phoneVal], ['관심 사항', picks.length ? picks.join(', ') : '상담 희망']].forEach(function (row) {
           var d = document.createElement('div');
           d.appendChild(el('dt', null, row[0]));
           d.appendChild(el('dd', null, row[1]));

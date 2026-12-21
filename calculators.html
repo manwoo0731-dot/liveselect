@@ -41,10 +41,10 @@
     </a>
 
     <nav class="nav" id="primaryNav" aria-label="주요 메뉴">
-      <a class="nav__link" href="index.html#calculators">세금·수수료 계산기</a>
-      <a class="nav__link" href="index.html#projects">현장</a>
-      <a class="nav__link" href="index.html#movein">입주 체크리스트</a>
-      <a class="nav__link" href="index.html#apply">상담 신청</a>
+      <a class="nav__link" href="index.html#sites">현장 보기</a>
+      <a class="nav__link" href="calculators.html" aria-current="page">세금·복비 계산기</a>
+      <a class="nav__link" href="movein.html">입주 준비</a>
+      <a class="nav__link" href="index.html#apply">1:1 상담</a>
       <a class="nav__link nav__hs" href="https://highselect.co.kr/" target="_blank" rel="noopener">30억+ 하이엔드 비교 · HIGHSELECT <i aria-hidden="true">↗</i></a>
     </nav>
 
@@ -66,7 +66,7 @@
     <div>
       <p class="page-head__tag">LIVESELECT CALCULATORS · 실거주 아파트 큐레이션</p>
       <h1 class="page-head__title" id="pageTitle">세금·수수료 계산기</h1>
-      <p class="page-head__desc">취득세 · 양도소득세 · 중개수수료(복비) · 분양권 전매 실수령액까지 — 입력한 조건에 맞춰 즉시 계산합니다. 모든 계산은 이 브라우저 안에서만 이루어지며 입력값은 어디로도 전송되지 않습니다.</p>
+      <p class="page-head__desc">취득세 · 양도세 · 중개수수료(복비) · 분양권 전매 실수령액을 입력한 조건에 맞춰 바로 계산합니다. 입력값은 이 브라우저 밖으로 전송되지 않습니다.</p>
     </div>
     <div class="page-head__chips">
       <span class="page-chip">기준일 2026.12.21</span>
@@ -164,22 +164,26 @@
         </div>
       </div>
 
-      <div class="info-box">
-        <h4>취득세 계산 기준 (2026년 12월 현행 · 지방세법)</h4>
-        <ul>
-          <li><b>기본세율(1~3%)</b> — 6억 원 이하 1% + 지방교육세 0.1% / 6억 초과~9억 이하 누진 ((취득가액 × 2 ÷ 3억 − 3)%, 소수점 넷째 자리 반올림) / 9억 초과 3% + 지방교육세 0.3%</li>
-          <li><b>중과세율</b> — 조정대상지역 2주택 · 비조정대상지역 3주택 8% (+ 지방교육세 0.4%) / 조정대상지역 3주택 이상 · 비조정대상지역 4주택 이상 · 법인 12% (+ 지방교육세 0.4%)</li>
-          <li><b>농어촌특별세</b> — 전용 85㎡ 초과 시 기본세율 구간 0.2%, 8% 중과 0.6%, 12% 중과 1.0%</li>
-          <li><b>일시적 2주택</b> — 이사·학업·취업 등으로 새 주택을 취득하고 기한(원칙 3년, 조정대상지역 2년 등) 내 종전 주택을 처분하면 기본세율을 적용하며, 기한 내 처분하지 않으면 중과세율로 추징됩니다.</li>
-        </ul>
-      </div>
-      <div class="info-box info-box--warn">
-        <h4>참고 · 반영하지 않은 항목</h4>
-        <ul>
-          <li>생애최초 주택 구입 감면 등 각종 감면·면제, 중과 제외 주택(시가표준액 예외 등), 상속·증여 취득은 반영하지 않았습니다.</li>
-          <li>지방세법 기준의 모의 계산입니다. 실제 고지·납부 세액은 위택스(wetax.go.kr) 또는 관할 시·군·구청에서 확인하세요.</li>
-        </ul>
-      </div>
+      <details class="info-box info-details">
+        <summary>취득세 계산 기준 (2026년 12월 현행 · 지방세법)</summary>
+        <div class="info-details__body">
+          <ul>
+            <li><b>기본세율(1~3%)</b> — 6억 원 이하 1% + 지방교육세 0.1% / 6억 초과~9억 이하 누진 ((취득가액 × 2 ÷ 3억 − 3)%, 소수점 넷째 자리 반올림) / 9억 초과 3% + 지방교육세 0.3%</li>
+            <li><b>중과세율</b> — 조정대상지역 2주택 · 비조정대상지역 3주택 8% (+ 지방교육세 0.4%) / 조정대상지역 3주택 이상 · 비조정대상지역 4주택 이상 · 법인 12% (+ 지방교육세 0.4%)</li>
+            <li><b>농어촌특별세</b> — 전용 85㎡ 초과 시 기본세율 구간 0.2%, 8% 중과 0.6%, 12% 중과 1.0%</li>
+            <li><b>일시적 2주택</b> — 이사·학업·취업 등으로 새 주택을 취득하고 기한(원칙 3년, 조정대상지역 2년 등) 내 종전 주택을 처분하면 기본세율을 적용하며, 기한 내 처분하지 않으면 중과세율로 추징됩니다.</li>
+          </ul>
+        </div>
+      </details>
+      <details class="info-box info-box--warn info-details">
+        <summary>참고 · 반영하지 않은 항목</summary>
+        <div class="info-details__body">
+          <ul>
+            <li>생애최초 주택 구입 감면 등 각종 감면·면제, 중과 제외 주택(시가표준액 예외 등), 상속·증여 취득은 반영하지 않았습니다.</li>
+            <li>지방세법 기준의 모의 계산입니다. 실제 고지·납부 세액은 위택스(wetax.go.kr) 또는 관할 시·군·구청에서 확인하세요.</li>
+          </ul>
+        </div>
+      </details>
     </div>
   </div>
 </section>
@@ -298,24 +302,28 @@
         </div>
       </div>
 
-      <div class="info-box">
-        <h4>1세대 1주택 비과세 · 장기보유특별공제 참고 안내</h4>
-        <ul>
-          <li><b>비과세 요건</b> — 1세대가 1주택을 보유(보유 2년 이상, 취득 당시 조정대상지역이었다면 거주 요건도 함께 확인)하고 양도가액이 12억 원 이하이면 양도소득세가 비과세됩니다. 이 계산기는 비과세 여부를 자동 판정하지 않습니다.</li>
-          <li><b>고가주택(12억 원 초과)</b> — 양도가액 중 12억 원 초과분에 해당하는 양도차익만 과세하며, 1세대 1주택 장기보유특별공제(표2, 보유·거주기간 최대 80%)가 적용됩니다.</li>
-          <li><b>분양권</b> — 분양권은 1세대 1주택 비과세 및 장기보유특별공제 대상이 아닙니다. 보유 1년 미만 70%, 1년 이상 60%의 단일 세율이 적용됩니다.</li>
-          <li><b>단기보유</b> — 주택·입주권은 1년 미만 70%, 1년 이상 2년 미만 60%, 2년 이상 기본세율(6~45%)이 적용됩니다.</li>
-          <li><b>기본세율</b> — 1,400만 원 이하 6% · 5,000만 원 이하 15% · 8,800만 원 이하 24% · 1.5억 원 이하 35% · 3억 원 이하 38% · 5억 원 이하 40% · 10억 원 이하 42% · 10억 원 초과 45% (누진공제 적용) + 지방소득세 10%.</li>
-        </ul>
-      </div>
-      <div class="info-box info-box--warn">
-        <h4>참고 · 반영하지 않은 항목</h4>
-        <ul>
-          <li>조정대상지역 다주택 중과(2026.5.10 이후 양도분 2주택 기본세율 +20%p, 3주택 이상 +30%p·장기보유특별공제 배제), 1세대 1주택 고가주택의 비례 과세·표2 공제, 각종 감면은 반영하지 않았습니다.</li>
-          <li>일반 아파트 3년 이상 보유 시에는 일반 장기보유특별공제(표1)를 자동 반영합니다. 분양권·단기보유에는 적용되지 않습니다.</li>
-          <li>소득세법 기준의 모의 계산입니다. 실제 신고 전 홈택스(hometax.go.kr) 또는 세무사 확인이 필요합니다.</li>
-        </ul>
-      </div>
+      <details class="info-box info-details">
+        <summary>1세대 1주택 비과세 · 장기보유특별공제 참고 안내</summary>
+        <div class="info-details__body">
+          <ul>
+            <li><b>비과세 요건</b> — 1세대가 1주택을 보유(보유 2년 이상, 취득 당시 조정대상지역이었다면 거주 요건도 함께 확인)하고 양도가액이 12억 원 이하이면 양도소득세가 비과세됩니다. 이 계산기는 비과세 여부를 자동 판정하지 않습니다.</li>
+            <li><b>고가주택(12억 원 초과)</b> — 양도가액 중 12억 원 초과분에 해당하는 양도차익만 과세하며, 1세대 1주택 장기보유특별공제(표2, 보유·거주기간 최대 80%)가 적용됩니다.</li>
+            <li><b>분양권</b> — 분양권은 1세대 1주택 비과세 및 장기보유특별공제 대상이 아닙니다. 보유 1년 미만 70%, 1년 이상 60%의 단일 세율이 적용됩니다.</li>
+            <li><b>단기보유</b> — 주택·입주권은 1년 미만 70%, 1년 이상 2년 미만 60%, 2년 이상 기본세율(6~45%)이 적용됩니다.</li>
+            <li><b>기본세율</b> — 1,400만 원 이하 6% · 5,000만 원 이하 15% · 8,800만 원 이하 24% · 1.5억 원 이하 35% · 3억 원 이하 38% · 5억 원 이하 40% · 10억 원 이하 42% · 10억 원 초과 45% (누진공제 적용) + 지방소득세 10%.</li>
+          </ul>
+        </div>
+      </details>
+      <details class="info-box info-box--warn info-details">
+        <summary>참고 · 반영하지 않은 항목</summary>
+        <div class="info-details__body">
+          <ul>
+            <li>조정대상지역 다주택 중과(2026.5.10 이후 양도분 2주택 기본세율 +20%p, 3주택 이상 +30%p·장기보유특별공제 배제), 1세대 1주택 고가주택의 비례 과세·표2 공제, 각종 감면은 반영하지 않았습니다.</li>
+            <li>일반 아파트 3년 이상 보유 시에는 일반 장기보유특별공제(표1)를 자동 반영합니다. 분양권·단기보유에는 적용되지 않습니다.</li>
+            <li>소득세법 기준의 모의 계산입니다. 실제 신고 전 홈택스(hometax.go.kr) 또는 세무사 확인이 필요합니다.</li>
+          </ul>
+        </div>
+      </details>
     </div>
   </div>
 </section>
@@ -417,35 +425,39 @@
         </div>
       </div>
 
-      <div class="info-box">
-        <h4>주택 매매 · 분양권 중개보수 상한요율 (공인중개사법 시행규칙 별표1)</h4>
-        <div class="table-wrap">
-          <table class="rate-table">
-            <caption>거래금액 구간별 상한요율 · 한도액</caption>
-            <thead><tr><th scope="col">거래금액</th><th scope="col">상한요율</th><th scope="col">한도액</th></tr></thead>
-            <tbody>
-              <tr><td>5천만 원 미만</td><td>0.6%</td><td>25만 원</td></tr>
-              <tr><td>5천만 원 이상 ~ 2억 원 미만</td><td>0.5%</td><td>80만 원</td></tr>
-              <tr><td>2억 원 이상 ~ 9억 원 미만</td><td>0.4%</td><td>없음</td></tr>
-              <tr><td>9억 원 이상 ~ 12억 원 미만</td><td>0.5%</td><td>없음</td></tr>
-              <tr><td>12억 원 이상 ~ 15억 원 미만</td><td>0.6%</td><td>없음</td></tr>
-              <tr><td>15억 원 이상</td><td>0.7%</td><td>없음</td></tr>
-            </tbody>
-          </table>
+      <details class="info-box info-details">
+        <summary>주택 매매 · 분양권 중개보수 상한요율표 보기</summary>
+        <div class="info-details__body">
+          <div class="table-wrap">
+            <table class="rate-table">
+              <caption>거래금액 구간별 상한요율 · 한도액 (공인중개사법 시행규칙 별표1)</caption>
+              <thead><tr><th scope="col">거래금액</th><th scope="col">상한요율</th><th scope="col">한도액</th></tr></thead>
+              <tbody>
+                <tr><td>5천만 원 미만</td><td>0.6%</td><td>25만 원</td></tr>
+                <tr><td>5천만 원 이상 ~ 2억 원 미만</td><td>0.5%</td><td>80만 원</td></tr>
+                <tr><td>2억 원 이상 ~ 9억 원 미만</td><td>0.4%</td><td>없음</td></tr>
+                <tr><td>9억 원 이상 ~ 12억 원 미만</td><td>0.5%</td><td>없음</td></tr>
+                <tr><td>12억 원 이상 ~ 15억 원 미만</td><td>0.6%</td><td>없음</td></tr>
+                <tr><td>15억 원 이상</td><td>0.7%</td><td>없음</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul>
+            <li><b>분양권 거래금액</b> = 거래 당시까지 납입한 금액(융자 포함) + 프리미엄.</li>
+            <li>중개보수는 거래금액 × 상한요율 이내에서 결정되며 한도액을 초과할 수 없습니다. 통상 매도인·매수인이 각각 부담합니다.</li>
+            <li>주택 외(오피스텔·상가·토지 등) 중개보수는 0.9% 이내 협의 요율 등 별도 기준이 적용됩니다.</li>
+          </ul>
         </div>
-        <ul>
-          <li><b>분양권 거래금액</b> = 거래 당시까지 납입한 금액(융자 포함) + 프리미엄.</li>
-          <li>중개보수는 거래금액 × 상한요율 이내에서 결정되며 한도액을 초과할 수 없습니다. 통상 매도인·매수인이 각각 부담합니다.</li>
-          <li>주택 외(오피스텔·상가·토지 등) 중개보수는 0.9% 이내 협의 요율 등 별도 기준이 적용됩니다.</li>
-        </ul>
-      </div>
-      <div class="info-box info-box--warn">
-        <h4>참고</h4>
-        <ul>
-          <li>부가가치세는 개업공인중개사의 과세사업자 여부에 따라 달라지므로 계약 전에 확인하세요.</li>
-          <li>공인중개사법 시행규칙(2021.10.19 시행) 기준의 모의 계산입니다.</li>
-        </ul>
-      </div>
+      </details>
+      <details class="info-box info-box--warn info-details">
+        <summary>참고 · 반영하지 않은 항목</summary>
+        <div class="info-details__body">
+          <ul>
+            <li>부가가치세는 개업공인중개사의 과세사업자 여부에 따라 달라지므로 계약 전에 확인하세요.</li>
+            <li>공인중개사법 시행규칙(2021.10.19 시행) 기준의 모의 계산입니다.</li>
+          </ul>
+        </div>
+      </details>
     </div>
   </div>
 </section>
@@ -541,31 +553,35 @@
         </div>
       </div>
 
-      <div class="info-box">
-        <h4>분양권 전매 계산 기준</h4>
-        <ul>
-          <li><b>양도차익</b> = 프리미엄 − 필요경비(그 외 필요경비 + 예상 중개수수료). 필요경비는 영수증·증빙이 있는 실제 지출만 인정됩니다.</li>
-          <li><b>과세표준</b> = 양도차익 − 양도소득 기본공제 250만 원(연 1회) → <b>세율</b> 보유 1년 미만 70% / 1년 이상 60% + 지방소득세 10%.</li>
-          <li><b>중개수수료</b> = (기납입 계약금·중도금 + 프리미엄) × 상한요율(한도액 적용) + 부가세 10%.</li>
-          <li>기납입 계약금·중도금 반환분은 별도이며, 이 요약의 실수령액은 프리미엄에서 세금·중개수수료를 뺀 참고 금액입니다.</li>
-        </ul>
-      </div>
-      <div class="info-box info-box--warn">
-        <h4>참고 · 반영하지 않은 항목</h4>
-        <ul>
-          <li>분양권 전매제한 기간, 겸제·전매 허용 여부, 조정대상지역 다주택 중과, 미등기 양도 등은 반영하지 않았습니다. 계약 전 공공주택특별법·주택법상 전매제한과 사업 주체의 계약 조건을 반드시 확인하세요.</li>
-          <li>소득세법·공인중개사법 기준의 모의 계산입니다. 실제 신고 전 홈택스 또는 세무사 확인이 필요합니다.</li>
-        </ul>
-      </div>
+      <details class="info-box info-details">
+        <summary>분양권 전매 계산 기준</summary>
+        <div class="info-details__body">
+          <ul>
+            <li><b>양도차익</b> = 프리미엄 − 필요경비(그 외 필요경비 + 예상 중개수수료). 필요경비는 영수증·증빙이 있는 실제 지출만 인정됩니다.</li>
+            <li><b>과세표준</b> = 양도차익 − 양도소득 기본공제 250만 원(연 1회) → <b>세율</b> 보유 1년 미만 70% / 1년 이상 60% + 지방소득세 10%.</li>
+            <li><b>중개수수료</b> = (기납입 계약금·중도금 + 프리미엄) × 상한요율(한도액 적용) + 부가세 10%.</li>
+            <li>기납입 계약금·중도금 반환분은 별도이며, 이 요약의 실수령액은 프리미엄에서 세금·중개수수료를 뺀 참고 금액입니다.</li>
+          </ul>
+        </div>
+      </details>
+      <details class="info-box info-box--warn info-details">
+        <summary>참고 · 반영하지 않은 항목</summary>
+        <div class="info-details__body">
+          <ul>
+            <li>분양권 전매제한 기간, 겸제·전매 허용 여부, 조정대상지역 다주택 중과, 미등기 양도 등은 반영하지 않았습니다. 계약 전 공공주택특별법·주택법상 전매제한과 사업 주체의 계약 조건을 반드시 확인하세요.</li>
+            <li>소득세법·공인중개사법 기준의 모의 계산입니다. 실제 신고 전 홈택스 또는 세무사 확인이 필요합니다.</li>
+          </ul>
+        </div>
+      </details>
     </div>
   </div>
 </section>
 
 <div class="container">
-  <div class="calc-disclaimer">
-    <b>모의 계산 안내</b>
-    본 계산기는 2026년 12월 현행 지방세법·소득세법·공인중개사법 시행규칙을 기준으로 한 참고용 추정치로, 법적 효력이 없습니다. 실제 고지·납부 세액과 중개보수는 취득·양도 조건, 증빙, 감면·중과 여부, 계약 시점의 조정대상지역 지정 현황 등에 따라 달라질 수 있으니 반드시 위택스·홈택스·세무사·공인중개사를 통해 확인하시기 바랍니다. 입력값은 이 브라우저 밖으로 전송·저장되지 않습니다.
-  </div>
+  <details class="calc-disclaimer calc-disclaimer--details">
+    <summary>모의 계산 안내 · 법적 효력 없음</summary>
+    <p>본 계산기는 2026년 12월 현행 지방세법·소득세법·공인중개사법 시행규칙을 기준으로 한 참고용 추정치로, 법적 효력이 없습니다. 실제 고지·납부 세액과 중개보수는 취득·양도 조건, 증빙, 감면·중과 여부, 계약 시점의 조정대상지역 지정 현황 등에 따라 달라질 수 있으니 반드시 위택스·홈택스·세무사·공인중개사를 통해 확인하시기 바랍니다. 입력값은 이 브라우저 밖으로 전송·저장되지 않습니다.</p>
+  </details>
 </div>
 
 </main>
@@ -575,7 +591,7 @@
      ===================================================================== -->
 <footer class="site-footer">
   <div class="container">
-    <div class="footer-top">
+    <div class="footer-top footer-top--simple">
       <div class="footer-brand">
         <a class="brand" href="index.html" aria-label="리브셀렉트 홈">
           <span class="brand__mark" aria-hidden="true">
@@ -586,25 +602,15 @@
             <span class="brand__sub">LIVESELECT</span>
           </span>
         </a>
-        <p class="footer-desc">집은 Buy(사는 것)가 아니라 Live(사는 것)입니다.<br>실거주·선착순 분양 조건·세금·수수료까지 한눈에 비교하는 아파트 큐레이션 포털.</p>
+        <p class="footer-desc">집은 Buy(사는 것)가 아니라 Live(사는 것)입니다.<br>실거주 아파트 현장을 고르는 큐레이션 포털.</p>
       </div>
       <div class="footer-col">
-        <h3>계산기</h3>
+        <h3>바로가기</h3>
         <ul>
-          <li><a href="calculators.html#acq">취득세 계산기</a></li>
-          <li><a href="calculators.html#transfer">양도소득세 계산기</a></li>
-          <li><a href="calculators.html#broker">중개수수료 계산기</a></li>
-          <li><a href="calculators.html#resale">분양권 전매 실수령액</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h3>둘러보기</h3>
-        <ul>
-          <li><a href="index.html#projects">등록 현장</a></li>
-          <li><a href="index.html#movein">입주 원스탑 체크리스트</a></li>
-          <li><a href="index.html#about">리브셀렉트 소개</a></li>
-          <li><a href="index.html#apply">상담 신청</a></li>
-          <li><a href="index.html#faq">자주 묻는 질문</a></li>
+          <li><a href="index.html#sites">현장 보기</a></li>
+          <li><a href="calculators.html">세금·복비 계산기</a></li>
+          <li><a href="movein.html">입주 준비 체크리스트</a></li>
+          <li><a href="index.html#apply">1:1 상담 신청</a></li>
         </ul>
       </div>
       <a class="footer-hs" href="https://highselect.co.kr/" target="_blank" rel="noopener">
@@ -614,8 +620,8 @@
       </a>
     </div>
     <div class="footer-legal">
-      <p><b>안내</b> 본 사이트는 정보 제공 목적의 아파트 큐레이션 포털이며, 분양 권유 및 계약의 당사자가 아닙니다. 분양가·잔여 세대·계약 조건은 사업 주체의 공식 공고와 상담으로 확인하시기 바랍니다.</p>
-      <p><b>모의 계산</b> 세금·수수료 계산기는 2026년 12월 현행 지방세법·소득세법·공인중개사법 시행규칙을 기준으로 한 참고용 추정치로, 실제 고지·납부 금액과 다를 수 있습니다.</p>
+      <p>본 사이트는 정보 제공 목적의 아파트 큐레이션 포털이며, 분양 권유 및 계약의 당사자가 아닙니다. 분양가·계약 조건은 사업 주체의 공식 공고로 확인하세요.</p>
+      <p>세금·수수료 계산 결과는 2026년 12월 현행 세법 기준의 모의 계산 참고치입니다. 자료 기준일 2026.12.21.</p>
       <p class="footer-copy">© 2026 LIVESELECT. All rights reserved.</p>
     </div>
   </div>
