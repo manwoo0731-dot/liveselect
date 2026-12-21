@@ -387,9 +387,9 @@
      Apply form (UI template; connects when FORM_ENDPOINT is set)
      ------------------------------------------------------------------- */
   var EXTRA_INTERESTS = [
-    { id: 'recommend', name: '현장·미분양 추천', note: '조건 맞춤' },
-    { id: 'loan', name: '주담대·대출 규제 상담', note: '한도·규제' },
-    { id: 'cheongyak', name: '청약 자격·일정 상담', note: '자격·일정' },
+    { id: 'recommend', name: '현장·미분양 추천', note: '' },
+    { id: 'loan', name: '주담대·대출 규제 상담', note: '' },
+    { id: 'cheongyak', name: '청약 자격·일정 상담', note: '' },
     { id: 'package', name: '입주 원스탑 패키지', note: '입주 9종' }
   ];
 
