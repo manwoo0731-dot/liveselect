@@ -1,6 +1,7 @@
 /* =====================================================================
-   LIVESELECT — 아파트 입주 10단계 체크리스트 (준비 순서 가이드)
+   LIVESELECT — 아파트 입주 10단계 체크리스트 (시간순 준비 순서 가이드)
    - 체크 상태는 브라우저 localStorage에 저장됩니다. (기기 밖으로 전송되지 않음)
+   - 저장 키는 단계 번호가 아닌 내용 slug(data-chk) 기준입니다.
    ===================================================================== */
 (function () {
   'use strict';
@@ -35,7 +36,7 @@
 (function () {
   'use strict';
 
-  var STORAGE_KEY = 'liveselect.movein.v2';
+  var STORAGE_KEY = 'liveselect.movein.v3';
   var list = document.getElementById('moveinList');
   if (!list) return;
 

@@ -13,7 +13,7 @@
 index.html              메인 v2 — 현장 고르기 중심 (히어로 · 현장 목록 · 보조 도구 3열 띠 · 1:1 현장·미분양 상담 창구 · FAQ)
 calculators.html        세금·수수료 계산기 4종 (탭 UI, #acq / #transfer / #broker / #resale · 안내 박스는 details 접힘 · 분양권 전매 절차 가이드)
 cheongyak.html          청약 가이드·가점 계산기 (민영 84점 가점 실시간 계산 · 공공분양 vs 민영분양 비교표 · 특별공급 6종 핵심 자격 · FAQ)
-movein.html             입주 10단계 체크리스트 (준비 순서 가이드 · localStorage 저장)
+movein.html             입주 10단계 체크리스트 (시간순: 대출·잔금 → 사전점검 → 가전 옵션 → 부분 인테리어 → 줄눈·탄성코트 → 입주증·열쇠 → 입주청소 → 이사 → 가구·커튼 → 인터넷·TV · localStorage 저장)
 insights/index.html     뉴스 스크랩·칼럼 목록 (카테고리 필터: 전체 · 시장·규제 스크랩 · 청약·대출 가이드 · 실무 칼럼)
 insights/presale-house-count.html  실무 칼럼 1편 — 「분양권·미분양, 언제 주택수에 들어가고 언제 무주택일까? (청약·취득세·양도세 3단 정리)」
 assets/styles.css       공통 스타일 (네이비 #162642 · 화이트 · 스카이블루 / Pretendard · Noto Sans KR)
@@ -21,7 +21,7 @@ assets/sites.json       현장 목록 데이터 (카드 · 권역 필터 · 상�
 assets/sites.js         sites.json 렌더링 · 필터 · 모달 · 상담 폼 검증
 assets/calc.js          계산기 4종 로직 (클라이언트 전용, 입력값 전송 없음)
 assets/cheongyak.js     청약 가점 계산기 로직 (84점 만점 · 배우자 통장 합산 최대 3점 · 클라이언트 전용)
-assets/movein.js        입주 10단계 체크리스트 (localStorage 저장) · 헤더 메뉴
+assets/movein.js        입주 10단계 체크리스트 (localStorage 저장 · 내용 slug 키 v3) · 헤더 메뉴
 assets/insights.js      뉴스·칼럼 카테고리 필터 · 헤더 메뉴
 images/                 현장 이미지 · OG 이미지
 robots.txt / sitemap.xml / llms.txt
@@ -107,7 +107,7 @@ robots.txt / sitemap.xml / llms.txt
 
 ## 정적 자산 캐시 버전
 
-- `assets/styles.css?v=9`, `assets/sites.js?v=8`, `assets/calc.js?v=7`, `assets/cheongyak.js?v=1`, `assets/movein.js?v=7`, `assets/insights.js?v=7` — JS/CSS를 수정하면 모든 HTML에서 해당 `?v=` 숫자를 함께 올립니다.
+- `assets/styles.css?v=9`, `assets/sites.js?v=8`, `assets/calc.js?v=7`, `assets/cheongyak.js?v=1`, `assets/movein.js?v=8`, `assets/insights.js?v=7` — JS/CSS를 수정하면 모든 HTML에서 해당 `?v=` 숫자를 함께 올립니다.
 
 ## 배포
 
