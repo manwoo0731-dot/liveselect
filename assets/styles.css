@@ -127,7 +127,7 @@ img,svg{display:block;max-width:100%}
 
 /* Tools strip (보조 도구 띠) */
 .tools-strip{padding:40px 0;background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.tools-strip__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tools-strip__grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .tool-card{display:flex;align-items:center;gap:16px;padding:20px 24px;border:1px solid var(--line);border-radius:14px;background:#fff;text-decoration:none;transition:border-color .18s,box-shadow .18s,transform .18s}
 .tool-card:hover{border-color:var(--sky);box-shadow:0 14px 34px rgba(22,38,66,.09);transform:translateY(-2px)}
 .tool-card__icon{flex:none;width:42px;height:42px;display:grid;place-items:center;border-radius:11px;background:var(--sky-50);border:1px solid var(--sky-100);color:var(--navy)}
@@ -661,6 +661,54 @@ fieldset.field > legend{padding:0;margin-bottom:2px}
 .article-back a:hover{text-decoration:underline}
 
 /* ---------------------------------------------------------------------
+   Cheongyak guide & score calculator (cheongyak.html)
+   --------------------------------------------------------------------- */
+.cy-section{padding:56px 0 72px}
+.cy-section .calc-intro h2 small{font-size:.56em;font-weight:700;color:var(--muted);letter-spacing:-.01em}
+.score-bars{display:grid;gap:14px;padding:4px 0 10px}
+.score-bar__head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-size:13px;font-weight:700;color:var(--text)}
+.score-bar__head span{color:var(--muted)}
+.score-bar__head b{font-size:14px;font-weight:800;color:var(--navy)}
+.score-bar{height:9px;margin-top:6px;overflow:hidden;border-radius:999px;background:var(--slate-100)}
+.score-bar > span{display:block;width:0;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--sky-600),var(--sky));transition:width .25s ease}
+.score-bar--navy > span{background:linear-gradient(90deg,var(--navy-700),var(--navy))}
+.cy-interpret{margin-top:14px;padding:13px 15px;border-radius:10px;background:var(--sky-50);border:1px solid var(--sky-100);font-size:12.8px;line-height:1.68;color:#3d5570}
+.cy-footnote{margin-top:14px;font-size:12.5px;line-height:1.65;color:var(--muted)}
+
+.compare-wrap{border-radius:14px;box-shadow:0 12px 30px rgba(13,26,47,.05)}
+.compare-table{width:100%;min-width:760px;border-collapse:collapse;font-size:13.2px;line-height:1.6;color:var(--text);word-break:keep-all}
+.compare-table caption{padding:13px 16px;text-align:left;font-size:12.5px;font-weight:800;color:var(--navy);background:var(--gray-50);border-bottom:1px solid var(--line)}
+.compare-table thead th{padding:12px 14px;background:var(--navy);color:#fff;font-size:13px;font-weight:800;text-align:left;vertical-align:top}
+.compare-table thead th:first-child{width:104px;color:#8fc4f2}
+.compare-table tbody th{width:104px;padding:11px 14px;border-bottom:1px solid var(--line-soft);border-right:1px solid var(--line-soft);background:var(--gray-50);font-size:12.8px;font-weight:800;color:var(--navy);text-align:left;vertical-align:top;white-space:nowrap}
+.compare-table td{padding:11px 14px;border-bottom:1px solid var(--line-soft);border-right:1px solid var(--line-soft);vertical-align:top}
+.compare-table td:last-child{border-right:0}
+.compare-table tbody tr:last-child th,.compare-table tbody tr:last-child td{border-bottom:0}
+.compare-table td b{font-weight:800;color:var(--navy)}
+.compare-table td em{font-style:normal;font-weight:700;color:var(--sky-700)}
+
+.supply-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.supply-card{display:flex;flex-direction:column;gap:10px;padding:24px 24px 20px;border:1px solid var(--line);border-top:4px solid var(--sky);border-radius:16px;background:#fff;box-shadow:0 10px 26px rgba(13,26,47,.04)}
+.supply-card__top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.supply-card__no{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--sky-600)}
+.supply-card__pct{padding:4px 9px;border-radius:999px;background:var(--sky-50);border:1px solid var(--sky-100);font-size:11.8px;font-weight:800;line-height:1.35;color:var(--sky-700)}
+.supply-card__title{font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--navy)}
+.supply-card__title small{font-size:12px;font-weight:700;letter-spacing:0;color:var(--muted)}
+.supply-card__dl{display:grid;gap:7px}
+.supply-card__dl > div{display:grid;grid-template-columns:70px minmax(0,1fr);gap:8px;font-size:13.2px;line-height:1.62}
+.supply-card__dl dt{font-weight:800;color:var(--navy)}
+.supply-card__dl dd{color:var(--text)}
+.supply-card__check{margin-top:auto;padding:11px 13px;border-radius:10px;background:var(--gray-50);font-size:12.6px;line-height:1.62;color:var(--muted)}
+.supply-card__check b{display:block;margin-bottom:2px;font-weight:800;color:var(--navy)}
+
+.cross-link{display:flex;align-items:center;gap:14px;margin-top:16px;padding:14px 18px;border:1px solid var(--sky-100);border-radius:12px;background:var(--sky-50);text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.cross-link:hover{border-color:var(--sky);box-shadow:0 8px 22px rgba(22,38,66,.08)}
+.cross-link__txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.cross-link__txt strong{font-size:14.5px;font-weight:800;letter-spacing:-.02em;color:var(--navy)}
+.cross-link__txt span{font-size:12.8px;line-height:1.55;color:#3d5570}
+.cross-link__arrow{margin-left:auto;flex:none;font-size:18px;font-weight:800;color:var(--sky-600)}
+
+/* ---------------------------------------------------------------------
    Responsive
    --------------------------------------------------------------------- */
 @media (max-width:1120px){
@@ -729,6 +777,9 @@ fieldset.field > legend{padding:0;margin-bottom:2px}
   .modal__art .card__art{height:190px;padding:18px 22px 18px}
   .modal__art .art__title{font-size:24px}
   .calc-panel{padding:36px 0 56px}
+  .cy-section{padding:32px 0 48px}
+  .supply-grid{grid-template-columns:1fr}
+  .supply-card{padding:20px 18px 18px}
   .calc-form{padding:20px}
   .resale-guide{padding:22px 18px 20px}
   .resale-flow{padding:18px 16px}
