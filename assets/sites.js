@@ -78,7 +78,7 @@
     renderFilter();
     bindForm();
 
-    /* index.html?interest=loan#apply 처럼 이동한 경우 해당 상담 칩 자동 선택 */
+    /* index.html?interest=recommend#apply 처럼 이동한 경우 해당 상담 칩 자동 선택 */
     var m = /[?&]interest=([^&]+)/.exec(window.location.search);
     if (m) {
       var key = decodeURIComponent(m[1]);
@@ -393,9 +393,7 @@
      Apply form (UI template; connects when FORM_ENDPOINT is set)
      ------------------------------------------------------------------- */
   var EXTRA_INTERESTS = [
-    { id: 'recommend', name: '현장·미분양 추천', note: '' },
-    { id: 'loan', name: '주담대·대출 규제 상담', note: '' },
-    { id: 'cheongyak', name: '청약 자격·일정 상담', note: '' }
+    { id: 'recommend', name: '현장·미분양 추천', note: '' }
   ];
 
   function renderChips() {
