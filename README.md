@@ -3,8 +3,8 @@
 > 집은 Buy(사는 것)가 아니라 Live(사는 것)입니다.
 > 실거주·선착순 분양 조건·세금·수수료까지 한눈에 비교하는 아파트 큐레이션 포털.
 
-- 라이브: https://manwoo0731-dot.github.io/liveselect/
-- 계산기: https://manwoo0731-dot.github.io/liveselect/calculators.html
+- 라이브: https://liveselect.co.kr/
+- 계산기: https://liveselect.co.kr/calculators.html
 
 ## 구성
 
@@ -84,12 +84,12 @@ robots.txt / sitemap.xml / llms.txt
 
 `assets/sites.js` 상단의 `FORM_ENDPOINT`에 Google Apps Script 웹앱 URL 등을 넣으면 상담 신청 폼이 실제 접수됩니다. 비어 있으면 제출 시 “입력 내용이 전송·저장되지 않았습니다” 안내만 표시됩니다. 상담 폼 칩은 상담 항목(현장·미분양 추천, 주담대·대출 규제 상담, 청약 자격·일정 상담)과 등록 현장으로 구성됩니다. `index.html?interest=loan#apply`처럼 이동하면 해당 `#chip-{id}` 칩이 자동 선택됩니다.
 
-## 커스텀 도메인 연결 (도메인 확정 후)
+## 커스텀 도메인 연결 (`liveselect.co.kr`)
 
-1. 루트에 `CNAME` 파일을 추가하고 도메인을 한 줄로 입력 (예: `liveselect.co.kr`).
-2. DNS에서 `CNAME` 레코드를 `manwoo0731-dot.github.io`로 지정 (또는 A 레코드 4개).
-3. GitHub 저장소 Settings → Pages → Custom domain 입력 후 HTTPS 강제.
-4. `index.html`·`calculators.html`·`movein.html`의 canonical/og:url, `sitemap.xml`, `robots.txt`, `llms.txt`의 URL을 새 도메인으로 치환.
+1. 루트 `CNAME` 파일에 `liveselect.co.kr` 입력 완료.
+2. DNS A 레코드 4개(`185.199.108.153`·`185.199.109.153`·`185.199.110.153`·`185.199.111.153`) 연결 완료.
+3. GitHub 저장소 Settings → Pages → Custom domain에 `liveselect.co.kr` 입력 후 HTTPS 강제 (저장소 관리자만 가능).
+4. `index.html`·`calculators.html`·`movein.html`·`insights/`의 canonical/og:url·JSON-LD, `sitemap.xml`, `robots.txt`, `llms.txt` URL을 새 도메인으로 치환 완료.
 
 ## 배포
 

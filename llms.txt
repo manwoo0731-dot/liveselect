@@ -3,17 +3,17 @@
 > 집은 Buy(사는 것)가 아니라 Live(사는 것)입니다. 실거주 아파트·분양 현장을 권역별로 고르고, 세금·비용 계산과 입주 준비까지 한곳에서 확인하는 큐레이션 포털입니다.
 
 ## 주요 페이지
-- 홈 (현장 고르기): https://manwoo0731-dot.github.io/liveselect/
-- 세금·수수료 계산기: https://manwoo0731-dot.github.io/liveselect/calculators.html
-  - 취득세 계산기: https://manwoo0731-dot.github.io/liveselect/calculators.html#acq
-  - 양도소득세 계산기: https://manwoo0731-dot.github.io/liveselect/calculators.html#transfer
-  - 중개수수료(복비) 계산기: https://manwoo0731-dot.github.io/liveselect/calculators.html#broker
-  - 분양권 전매 실수령액: https://manwoo0731-dot.github.io/liveselect/calculators.html#resale
-- 분양권 전매 절차 가이드 (일반 매매·가족·부부 증여): https://manwoo0731-dot.github.io/liveselect/calculators.html#resale
-- 입주 10단계 체크리스트: https://manwoo0731-dot.github.io/liveselect/movein.html
-- 뉴스 스크랩·칼럼: https://manwoo0731-dot.github.io/liveselect/insights/
-  - 실무 칼럼 · 분양권·미분양, 언제 주택수에 들어가고 언제 무주택일까? (청약·취득세·양도세 3단 정리): https://manwoo0731-dot.github.io/liveselect/insights/presale-house-count.html
-- 현장 데이터(JSON): https://manwoo0731-dot.github.io/liveselect/assets/sites.json
+- 홈 (현장 고르기): https://liveselect.co.kr/
+- 세금·수수료 계산기: https://liveselect.co.kr/calculators.html
+  - 취득세 계산기: https://liveselect.co.kr/calculators.html#acq
+  - 양도소득세 계산기: https://liveselect.co.kr/calculators.html#transfer
+  - 중개수수료(복비) 계산기: https://liveselect.co.kr/calculators.html#broker
+  - 분양권 전매 실수령액: https://liveselect.co.kr/calculators.html#resale
+- 분양권 전매 절차 가이드 (일반 매매·가족·부부 증여): https://liveselect.co.kr/calculators.html#resale
+- 입주 10단계 체크리스트: https://liveselect.co.kr/movein.html
+- 뉴스 스크랩·칼럼: https://liveselect.co.kr/insights/
+  - 실무 칼럼 · 분양권·미분양, 언제 주택수에 들어가고 언제 무주택일까? (청약·취득세·양도세 3단 정리): https://liveselect.co.kr/insights/presale-house-count.html
+- 현장 데이터(JSON): https://liveselect.co.kr/assets/sites.json
 
 ## 서비스 요약
 - 메인은 실거주 아파트·미분양 현장 고르기(권역·유형 필터, 상세 모달)가 중심입니다.

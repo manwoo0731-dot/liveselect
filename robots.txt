@@ -1,4 +1,4 @@
-# robots.txt for https://manwoo0731-dot.github.io/liveselect/
+# robots.txt for https://liveselect.co.kr/
 User-agent: *
 Allow: /
 
@@ -31,4 +31,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://manwoo0731-dot.github.io/liveselect/sitemap.xml
+Sitemap: https://liveselect.co.kr/sitemap.xml
