@@ -30,6 +30,7 @@
   --font:'Pretendard Variable',Pretendard,'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;
   --container:1200px;
   --header-h:72px;
+  --quicknav-h:40px;
   --radius:16px;
   --radius-sm:10px;
 }
@@ -102,6 +103,9 @@ img,svg{display:block;max-width:100%}
 .menu-btn span:nth-child(2){top:24px}
 .menu-btn[aria-expanded="true"] span:nth-child(1){top:19.5px;transform:rotate(45deg)}
 .menu-btn[aria-expanded="true"] span:nth-child(2){top:19.5px;transform:rotate(-45deg)}
+
+/* Mobile quick-nav — ≤980px only (데스크톱에서는 숨김) */
+.mobile-quicknav{display:none}
 
 /* ---------------------------------------------------------------------
    Hero (v2 · clean single column — 현장 고르기 중심)
@@ -681,6 +685,15 @@ fieldset.field > legend{padding:0;margin-bottom:2px}
   .nav{position:absolute;left:0;right:0;top:var(--header-h);display:none;flex-direction:column;align-items:stretch;gap:4px;margin:0;padding:12px 20px 18px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 16px 32px rgba(13,26,47,.12)}
   .site-header.is-open .nav{display:flex}
   .nav__link{padding:12px 14px}
+  .mobile-quicknav{display:flex;align-items:stretch;height:var(--quicknav-h);overflow-x:auto;background:#fff;border-top:1px solid var(--line-soft);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .mobile-quicknav::-webkit-scrollbar{display:none}
+  .mobile-quicknav__link{flex:1 0 auto;display:inline-flex;align-items:center;justify-content:center;padding:0 8px;border-bottom:2px solid transparent;font-size:13px;font-weight:700;letter-spacing:-.02em;line-height:1;color:var(--text);text-decoration:none;white-space:nowrap;transition:color .15s,background-color .15s,border-color .15s}
+  .mobile-quicknav__link:hover{color:var(--sky-700);background:var(--sky-50)}
+  .mobile-quicknav__link[aria-current="page"],
+  .mobile-quicknav__link.is-active{color:var(--navy);background:var(--sky-50);border-bottom-color:var(--sky)}
+  .site-header.is-open .mobile-quicknav{display:none}
+  html{scroll-padding-top:calc(var(--header-h) + var(--quicknav-h) + 16px)}
+  .calc-tabs-wrap{top:calc(var(--header-h) + var(--quicknav-h))}
   .nav__hs{display:flex;justify-content:space-between;margin-top:6px;padding-top:14px;border-top:1px solid var(--line-soft);border-radius:0;color:var(--sky-700)}
   .hero__inner{padding-top:64px;padding-bottom:56px}
   .hero__lead{max-width:none}
@@ -735,7 +748,7 @@ fieldset.field > legend{padding:0;margin-bottom:2px}
   .insight-card__title{font-size:19px}
   .insights-bar{align-items:flex-start;flex-direction:column}
   .page-head__chips{margin-top:2px}
-  .calc-tabs-wrap{top:var(--header-h)}
+  .calc-tabs-wrap{top:calc(var(--header-h) + var(--quicknav-h))}
   .calc-tab{height:38px;padding:0 14px;font-size:13.5px}
 }
 @media (max-width:420px){
