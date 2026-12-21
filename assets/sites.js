@@ -85,6 +85,12 @@
       if (document.getElementById('chip-' + key)) {
         window.setTimeout(function () { goApply(key); }, 60);
       }
+    } else if (window.location.hash) {
+      /* 카드 렌더링 후 높이가 늘어나 해시 위치가 어긋나는 문제 보정 */
+      try {
+        var hashTarget = document.querySelector(window.location.hash);
+        if (hashTarget) window.setTimeout(function () { hashTarget.scrollIntoView({ block: 'start' }); }, 40);
+      } catch (e) { /* 잘못된 해시 무시 */ }
     }
   }
 
