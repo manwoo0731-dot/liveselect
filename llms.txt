@@ -11,6 +11,8 @@
   - 분양권 전매 실수령액: https://manwoo0731-dot.github.io/liveselect/calculators.html#resale
 - 분양권 전매 절차 가이드 (일반 매매·가족·부부 증여): https://manwoo0731-dot.github.io/liveselect/calculators.html#resale
 - 입주 10단계 체크리스트: https://manwoo0731-dot.github.io/liveselect/movein.html
+- 뉴스 스크랩·칼럼: https://manwoo0731-dot.github.io/liveselect/insights/
+  - 실무 칼럼 · 분양권·미분양, 언제 주택수에 들어가고 언제 무주택일까? (청약·취득세·양도세 3단 정리): https://manwoo0731-dot.github.io/liveselect/insights/presale-house-count.html
 - 현장 데이터(JSON): https://manwoo0731-dot.github.io/liveselect/assets/sites.json
 
 ## 서비스 요약
@@ -19,6 +21,7 @@
 - 세금·수수료 계산기 4종 (2026년 12월 현행 지방세법·소득세법·공인중개사법 시행규칙 기준, 모의 계산)
 - 아파트 입주 준비 체크리스트 10단계 (준비 순서 가이드) (대출·잔금 → 사전점검 → 입주증 발급·열쇠 수령 → 가전 옵션 → 부분 인테리어 → 줄눈·탄성코트 → 입주청소 → 이사 → 가구·커튼 → 인터넷·TV)
 - 분양권 전매 절차 가이드: 일반 매매(매매계약 → 실거래가 신고 30일 이내 → 중도금 대출 은행 승계 심사 → 시행사·신탁사 명의변경 → 양도소득세 예정신고 2개월 이내) / 가족·부부 증여(증여계약서 → 시·군·구청 검인 → 중도금 대출 채무승계 → 시행사·신탁사 명의변경 → 증여세 신고 3개월 이내, 부담부증여 시 양도세 2개월 이내)
+- 뉴스 스크랩·칼럼 (insights/): 시장·규제 스크랩 / 청약·대출 가이드 / 실무 칼럼 카테고리 필터. 첫 칼럼은 분양권·미분양의 청약 무주택·취득세·양도세 주택 수 기준 3단 정리(기준일 2026-12-21)
 
 ## 등록 현장
 - 파크레스트 해남 (전남 해남) — 공식 홈페이지: https://parkresthaenam.co.kr/

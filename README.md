@@ -9,14 +9,17 @@
 ## 구성
 
 ```
-index.html              메인 v2 — 현장 고르기 중심 (히어로 · 현장 목록 · 보조 도구 띠 · 1:1 주거·청약·대출 상담 창구 · FAQ)
+index.html              메인 v2 — 현장 고르기 중심 (히어로 · 현장 목록 · 보조 도구 3열 띠 · 1:1 주거·청약·대출 상담 창구 · FAQ)
 calculators.html        세금·수수료 계산기 4종 (탭 UI, #acq / #transfer / #broker / #resale · 안내 박스는 details 접힘 · 분양권 전매 절차 가이드)
 movein.html             입주 10단계 체크리스트 (준비 순서 가이드 · localStorage 저장)
+insights/index.html     뉴스 스크랩·칼럼 목록 (카테고리 필터: 전체 · 시장·규제 스크랩 · 청약·대출 가이드 · 실무 칼럼)
+insights/presale-house-count.html  실무 칼럼 1편 — 「분양권·미분양, 언제 주택수에 들어가고 언제 무주택일까? (청약·취득세·양도세 3단 정리)」
 assets/styles.css       공통 스타일 (네이비 #162642 · 화이트 · 스카이블루 / Pretendard · Noto Sans KR)
 assets/sites.json       현장 목록 데이터 (카드 · 권역 필터 · 상세 모달 · 상담 폼 칩의 단일 소스)
 assets/sites.js         sites.json 렌더링 · 필터 · 모달 · 상담 폼 검증
 assets/calc.js          계산기 4종 로직 (클라이언트 전용, 입력값 전송 없음)
-assets/movein.js        입주 10단계 체크리스트 (localStorage 저장)
+assets/movein.js        입주 10단계 체크리스트 (localStorage 저장) · 헤더 메뉴
+assets/insights.js      뉴스·칼럼 카테고리 필터 · 헤더 메뉴
 images/                 현장 이미지 · OG 이미지
 robots.txt / sitemap.xml / llms.txt
 ```
@@ -54,6 +57,13 @@ robots.txt / sitemap.xml / llms.txt
 - `type`은 `apartment`(아파트) / `officetel`(오피스텔) / `mixed`(주상복합) 등을 사용할 수 있고, 유형 필터 옵션은 `sites.json`에서 자동 생성됩니다.
 - `categories`의 각 항목은 `{ "key": "...", "label": "..." }` 형식이며, 등록 현장이 1곳 이상인 권역만 필터에 노출됩니다.
 - 문구 작성 시 금융·납부 유예 관련 표현, 개인 1인칭 경력, 타사 홍보 링크는 넣지 않습니다.
+
+## 뉴스 스크랩·칼럼(`insights/`) 추가하기
+
+- **기사 스크랩·새 칼럼 1편 추가** — `insights/index.html`의 `#insightCards` 안에 `.insight-card` 한 장을 복사해 추가합니다. `data-category`에는 `market`(시장·규제 스크랩) / `guide`(청약·대출 가이드) / `column`(실무 칼럼) 중 하나를 지정하고, 카테고리 칩의 숫자(`<span>`)와 첫 배너의 링크를 함께 갱신합니다.
+- **칼럼 본문** — `insights/presale-house-count.html`을 템플릿으로 복사해 파일명을 바꾸고, 헤더·푸터의 상대 경로(`../index.html`, `../assets/styles.css?v=6`, `../assets/insights.js?v=6`)와 canonical·og:url을 새 주소로 맞춥니다.
+- 목록 페이지는 `.insight-card`의 `data-category`를 읽어 필터링하므로(`assets/insights.js`), 카드를 추가하기만 하면 필터 칩에 자동 반영됩니다.
+- 각 글은 발행일·기준일과 근거 법령(조문·시행일)을 본문 하단에 명시하고, 마지막 `#apply`(메인 1:1 상담 창구) 링크를 연결합니다.
 
 ## 세금·수수료 계산기 기준 (2026-12-21)
 

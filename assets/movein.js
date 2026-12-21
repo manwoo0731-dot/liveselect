@@ -5,6 +5,36 @@
 (function () {
   'use strict';
 
+  /* Header · mobile menu · scroll shadow */
+  var header = document.getElementById('siteHeader');
+  var menuBtn = document.getElementById('menuBtn');
+  if (header && menuBtn) {
+    var onScroll = function () { header.classList.toggle('is-scrolled', window.scrollY > 24); };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    var closeMenu = function () {
+      header.classList.remove('is-open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.setAttribute('aria-label', '메뉴 열기');
+    };
+    menuBtn.addEventListener('click', function () {
+      var open = header.classList.toggle('is-open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('#primaryNav a'), function (a) {
+      a.addEventListener('click', closeMenu);
+    });
+    document.addEventListener('click', function (e) {
+      if (header.classList.contains('is-open') && !header.contains(e.target)) closeMenu();
+    });
+    window.addEventListener('resize', function () { if (window.innerWidth > 980) closeMenu(); });
+  }
+})();
+
+(function () {
+  'use strict';
+
   var STORAGE_KEY = 'liveselect.movein.v2';
   var list = document.getElementById('moveinList');
   if (!list) return;
