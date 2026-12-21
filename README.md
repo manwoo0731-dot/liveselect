@@ -10,13 +10,13 @@
 
 ```
 index.html              메인 v2 — 현장 고르기 중심 (히어로 · 현장 목록 · 보조 도구 띠 · 1:1 주거·청약·대출 상담 창구 · FAQ)
-calculators.html        세금·수수료 계산기 4종 (탭 UI, #acq / #transfer / #broker / #resale · 안내 박스는 details 접힘)
-movein.html             입주 9단계 체크리스트 (준비 순서 가이드 · localStorage 저장)
+calculators.html        세금·수수료 계산기 4종 (탭 UI, #acq / #transfer / #broker / #resale · 안내 박스는 details 접힘 · 분양권 전매 절차 가이드)
+movein.html             입주 10단계 체크리스트 (준비 순서 가이드 · localStorage 저장)
 assets/styles.css       공통 스타일 (네이비 #162642 · 화이트 · 스카이블루 / Pretendard · Noto Sans KR)
 assets/sites.json       현장 목록 데이터 (카드 · 권역 필터 · 상세 모달 · 상담 폼 칩의 단일 소스)
 assets/sites.js         sites.json 렌더링 · 필터 · 모달 · 상담 폼 검증
 assets/calc.js          계산기 4종 로직 (클라이언트 전용, 입력값 전송 없음)
-assets/movein.js        입주 9단계 체크리스트 (localStorage 저장)
+assets/movein.js        입주 10단계 체크리스트 (localStorage 저장)
 images/                 현장 이미지 · OG 이미지
 robots.txt / sitemap.xml / llms.txt
 ```
@@ -63,6 +63,12 @@ robots.txt / sitemap.xml / llms.txt
 - **분양권 전매 실수령액** — 프리미엄 − 예상 양도세(국세 + 지방세) − 예상 중개수수료(부가세 포함) = 최종 실수령액. 예상 중개수수료는 자동으로 필요경비에 포함.
 
 > 모든 계산은 참고용 모의 계산이며, 실제 금액은 위택스·홈택스·세무사·공인중개사 확인이 필요합니다.
+
+## 분양권 전매 절차 가이드 (`calculators.html#resale`)
+
+- **일반 매매** — 매매계약 체결 → 부동산 거래(실거래가) 신고(30일 이내) → 중도금 대출 은행 승계 심사 → 시행사·신탁사 명의변경(권리의무승계) → 양도소득세 예정신고(양도일이 속한 달 말일부터 2개월 이내)
+- **가족·부부 증여** — 증여계약서 작성 → 시·군·구청 검인 → 중도금 대출 채무승계(부담부증여 여부 확인) → 시행사·신탁사 명의변경 → 증여세 신고(3개월 이내, 부담부증여 시 양도세 2개월 이내 별도 신고)
+- 현장·시행사·은행별로 필요 서류(인감증명서, 신분증 등) 및 일정이 다를 수 있어 사전 확인 안내를 함께 표시합니다.
 
 ## 상담 폼 연결 (추후)
 

@@ -516,6 +516,24 @@ fieldset.field > legend{padding:0;margin-bottom:2px}
 .rate-table tr:last-child td{border-bottom:0}
 .rate-table td:last-child,.rate-table th:last-child{text-align:right}
 
+.resale-guide{grid-column:1 / -1;margin-top:10px;padding:30px 32px 28px;border:1px solid var(--line);border-top:4px solid var(--sky);border-radius:16px;background:#fff;box-shadow:0 12px 30px rgba(13,26,47,.05)}
+.resale-guide__head{margin-bottom:20px}
+.resale-guide__head .eyebrow{margin-bottom:6px}
+.resale-guide__title{font-size:clamp(20px,2vw,24px);font-weight:800;letter-spacing:-.03em;color:var(--navy)}
+.resale-guide__lead{margin-top:8px;font-size:13.5px;line-height:1.65;color:var(--muted)}
+.resale-guide__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.resale-flow{padding:20px 22px;border:1px solid var(--line);border-radius:14px;background:var(--gray-50)}
+.resale-flow--gift{background:#fbfcfe}
+.resale-flow__title{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--navy)}
+.resale-flow__tag{padding:3px 9px;border-radius:999px;background:var(--navy);font-size:11.5px;font-weight:800;letter-spacing:0;color:#fff}
+.resale-flow--gift .resale-flow__tag{background:var(--sky-600)}
+.resale-flow__steps{display:grid;gap:12px;margin-top:16px;counter-reset:resale-step}
+.resale-flow__steps li{position:relative;padding-left:34px;counter-increment:resale-step}
+.resale-flow__steps li::before{content:counter(resale-step);position:absolute;left:0;top:0;width:24px;height:24px;display:grid;place-items:center;border:1px solid var(--line);border-radius:7px;background:#fff;font-size:11.5px;font-weight:800;color:var(--navy)}
+.resale-flow__steps b{display:block;font-size:13.8px;font-weight:800;line-height:1.45;color:var(--navy)}
+.resale-flow__steps span{display:block;margin-top:2px;font-size:12.8px;line-height:1.6;color:var(--muted)}
+.resale-guide__notice{margin-top:16px;padding:12px 14px;border-radius:10px;background:var(--sky-50);font-size:12.5px;font-weight:600;line-height:1.6;color:var(--sky-700)}
+
 .calc-disclaimer{margin-top:30px;padding:18px 20px;border:1px solid #f0dfc3;border-radius:12px;background:#fffaf1;font-size:13px;line-height:1.7;color:#6c5632}
 .calc-disclaimer b{display:block;margin-bottom:4px;font-weight:800;color:#7a4e00}
 .calc-disclaimer--details{padding:0;overflow:hidden}
@@ -554,6 +572,7 @@ fieldset.field > legend{padding:0;margin-bottom:2px}
   .movein-progress{width:100%}
   .chk-list{grid-template-columns:1fr}
   .calc-layout{grid-template-columns:1fr}
+  .resale-guide__grid{grid-template-columns:1fr}
   .result-card{position:static}
   .modal__specs{grid-template-columns:1fr}
   .faq-grid{grid-template-columns:1fr}
@@ -581,6 +600,8 @@ fieldset.field > legend{padding:0;margin-bottom:2px}
   .modal__art .art__title{font-size:24px}
   .calc-panel{padding:36px 0 56px}
   .calc-form{padding:20px}
+  .resale-guide{padding:22px 18px 20px}
+  .resale-flow{padding:18px 16px}
   .result-hero{padding:22px 20px 20px}
   .result-body{padding:6px 20px 20px}
   .footer-top{grid-template-columns:1fr;gap:24px}

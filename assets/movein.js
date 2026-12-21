@@ -1,11 +1,11 @@
 /* =====================================================================
-   LIVESELECT — 아파트 입주 9단계 체크리스트 (준비 순서 가이드)
+   LIVESELECT — 아파트 입주 10단계 체크리스트 (준비 순서 가이드)
    - 체크 상태는 브라우저 localStorage에 저장됩니다. (기기 밖으로 전송되지 않음)
    ===================================================================== */
 (function () {
   'use strict';
 
-  var STORAGE_KEY = 'liveselect.movein.v1';
+  var STORAGE_KEY = 'liveselect.movein.v2';
   var list = document.getElementById('moveinList');
   if (!list) return;
 

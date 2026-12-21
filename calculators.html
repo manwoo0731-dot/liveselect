@@ -5,11 +5,11 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>세금·수수료 계산기 — 리브셀렉트 LIVESELECT</title>
-<meta name="description" content="리브셀렉트 세금·수수료 계산기 — 취득세, 양도소득세(일반 아파트·분양권), 중개수수료(복비), 분양권 전매 실수령액을 2026년 현행 세법·상한요율 기준으로 바로 계산합니다.">
+<meta name="description" content="리브셀렉트 세금·수수료 계산기 — 취득세, 양도소득세(일반 아파트·분양권), 중개수수료(복비), 분양권 전매 실수령액을 2026년 현행 세법·상한요율 기준으로 바로 계산하고, 분양권 전매 절차(일반 매매·가족·부부 증여) 가이드도 함께 확인합니다.">
 <meta name="theme-color" content="#162642">
 <meta property="og:type" content="website">
 <meta property="og:title" content="세금·수수료 계산기 — 리브셀렉트 LIVESELECT">
-<meta property="og:description" content="취득세·양도세·중개수수료·분양권 전매 실수령액을 한곳에서 바로 계산합니다.">
+<meta property="og:description" content="취득세·양도세·중개수수료·분양권 전매 실수령액을 한곳에서 바로 계산합니다. 분양권 전매 절차(일반 매매·증여) 가이드 포함.">
 <meta property="og:url" content="https://manwoo0731-dot.github.io/liveselect/calculators.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://manwoo0731-dot.github.io/liveselect/calculators.html">
@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=4">
+<link rel="stylesheet" href="assets/styles.css?v=5">
 </head>
 <body>
 <a class="skip-link" href="#main">본문 바로가기</a>
@@ -470,7 +470,7 @@
     <div class="calc-layout">
       <div class="calc-intro">
         <h2>04 · 분양권 전매 실수령액 요약</h2>
-        <p>프리미엄 − 예상 양도세 − 예상 중개수수료 = 최종 실수령액. 분양권 전매를 가정해 세금과 복비를 함께 빼봅니다.</p>
+        <p>프리미엄 − 예상 양도세 − 예상 중개수수료 = 최종 실수령액. 분양권 전매를 가정해 세금과 복비를 함께 빼보고, 아래 전매 절차(일반 매매 · 가족·부부 증여) 가이드도 확인하세요.</p>
       </div>
 
       <form class="calc-form" id="resaleForm" novalidate>
@@ -573,6 +573,37 @@
           </ul>
         </div>
       </details>
+
+      <section class="resale-guide" aria-labelledby="resaleGuideTitle">
+        <div class="resale-guide__head">
+          <p class="eyebrow">분양권 전매 가이드</p>
+          <h3 class="resale-guide__title" id="resaleGuideTitle">분양권 전매 절차 — 일반 매매 vs 가족·부부 증여</h3>
+          <p class="resale-guide__lead">전매는 거래 상대와 방식에 따라 서류·신고 절차가 달라집니다. 아래 순서대로 진행하되, 단계마다 현장·시행사·은행 확인을 먼저 하세요.</p>
+        </div>
+        <div class="resale-guide__grid">
+          <article class="resale-flow resale-flow--sale" aria-labelledby="resaleSaleTitle">
+            <h4 class="resale-flow__title" id="resaleSaleTitle"><span class="resale-flow__tag">일반 매매</span> 분양권 전매 순서</h4>
+            <ol class="resale-flow__steps">
+              <li><b>매매계약 체결</b><span>매도인·매수인 간 매매계약서를 작성하고 계약금을 지급합니다.</span></li>
+              <li><b>부동산 거래(실거래가) 신고</b><span>계약 체결일부터 30일 이내에 관할 시·군·구청에 신고합니다.</span></li>
+              <li><b>중도금 대출 은행 승계 심사</b><span>매수인의 신용·소득을 확인해 중도금 대출 채무 승계 가능 여부를 심사합니다.</span></li>
+              <li><b>시행사·신탁사 명의변경</b><span>권리의무승계 — 분양계약자의 지위를 매수인으로 변경합니다.</span></li>
+              <li><b>양도소득세 예정신고</b><span>양도일이 속한 달의 말일부터 2개월 이내에 홈택스에서 신고·납부합니다.</span></li>
+            </ol>
+          </article>
+          <article class="resale-flow resale-flow--gift" aria-labelledby="resaleGiftTitle">
+            <h4 class="resale-flow__title" id="resaleGiftTitle"><span class="resale-flow__tag">증여</span> 부부 공동명의 · 가족 증여 순서</h4>
+            <ol class="resale-flow__steps">
+              <li><b>증여계약서 작성</b><span>증여자·수증자, 증여 재산과 조건을 적은 증여계약서를 작성합니다.</span></li>
+              <li><b>시·군·구청 검인</b><span>증여계약서를 관할 시·군·구청에 제출해 검인을 받습니다.</span></li>
+              <li><b>중도금 대출 채무승계</b><span>은행에 채무 인수 동의를 받고, 부담부증여 여부를 함께 확인합니다.</span></li>
+              <li><b>시행사·신탁사 명의변경</b><span>증여를 사유로 분양계약자 지위를 수증자로 변경합니다.</span></li>
+              <li><b>증여세 신고</b><span>증여일이 속한 달의 말일부터 3개월 이내에 신고·납부합니다. 부담부증여라면 양도소득세도 2개월 이내에 별도 신고합니다.</span></li>
+            </ol>
+          </article>
+        </div>
+        <p class="resale-guide__notice">※ 현장·시행사·은행별로 필요 서류(인감증명서, 신분증 등) 및 일정이 다를 수 있으니 사전 확인이 필요합니다.</p>
+      </section>
     </div>
   </div>
 </section>
@@ -627,6 +658,6 @@
   </div>
 </footer>
 
-<script src="assets/calc.js?v=4"></script>
+<script src="assets/calc.js?v=5"></script>
 </body>
 </html>
