@@ -5,6 +5,7 @@
 
 - 라이브: https://liveselect.co.kr/
 - 계산기: https://liveselect.co.kr/calculators.html
+- 청약 가이드·가점 계산기: https://liveselect.co.kr/cheongyak.html
 
 ## 구성
 
@@ -63,7 +64,7 @@ robots.txt / sitemap.xml / llms.txt
 ## 뉴스 스크랩·칼럼(`insights/`) 추가하기
 
 - **기사 스크랩·새 칼럼 1편 추가** — `insights/index.html`의 `#insightCards` 안에 `.insight-card` 한 장을 복사해 추가합니다. `data-category`에는 `market`(시장·규제 스크랩) / `guide`(청약·대출 가이드) / `column`(실무 칼럼) 중 하나를 지정하고, 카테고리 칩의 숫자(`<span>`)와 첫 배너의 링크를 함께 갱신합니다.
-- **칼럼 본문** — `insights/presale-house-count.html`을 템플릿으로 복사해 파일명을 바꾸고, 헤더·푸터의 상대 경로(`../index.html`, `../assets/styles.css?v=7`, `../assets/insights.js?v=7`)와 canonical·og:url을 새 주소로 맞춥니다.
+- **칼럼 본문** — `insights/presale-house-count.html`을 템플릿으로 복사해 파일명을 바꾸고, 헤더·푸터의 상대 경로(`../index.html`, `../assets/styles.css?v=9`, `../assets/insights.js?v=7`)와 canonical·og:url을 새 주소로 맞춥니다.
 - 목록 페이지는 `.insight-card`의 `data-category`를 읽어 필터링하므로(`assets/insights.js`), 카드를 추가하기만 하면 필터 칩에 자동 반영됩니다.
 - 각 글은 발행일·기준일과 근거 법령(조문·시행일)을 본문 하단에 명시하고, 마지막 `#apply`(메인 1:1 상담 창구) 링크를 연결합니다.
 
@@ -102,7 +103,11 @@ robots.txt / sitemap.xml / llms.txt
 1. 루트 `CNAME` 파일에 `liveselect.co.kr` 입력 완료.
 2. DNS A 레코드 4개(`185.199.108.153`·`185.199.109.153`·`185.199.110.153`·`185.199.111.153`) 연결 완료.
 3. GitHub 저장소 Settings → Pages → Custom domain에 `liveselect.co.kr` 입력 후 HTTPS 강제 (저장소 관리자만 가능).
-4. `index.html`·`calculators.html`·`movein.html`·`insights/`의 canonical/og:url·JSON-LD, `sitemap.xml`, `robots.txt`, `llms.txt` URL을 새 도메인으로 치환 완료.
+4. `index.html`·`calculators.html`·`cheongyak.html`·`movein.html`·`insights/`의 canonical/og:url·JSON-LD, `sitemap.xml`, `robots.txt`, `llms.txt` URL을 새 도메인으로 치환 완료.
+
+## 정적 자산 캐시 버전
+
+- `assets/styles.css?v=9`, `assets/sites.js?v=8`, `assets/calc.js?v=7`, `assets/cheongyak.js?v=1`, `assets/movein.js?v=7`, `assets/insights.js?v=7` — JS/CSS를 수정하면 모든 HTML에서 해당 `?v=` 숫자를 함께 올립니다.
 
 ## 배포
 
