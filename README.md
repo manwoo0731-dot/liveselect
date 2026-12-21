@@ -61,7 +61,7 @@ robots.txt / sitemap.xml / llms.txt
 ## 뉴스 스크랩·칼럼(`insights/`) 추가하기
 
 - **기사 스크랩·새 칼럼 1편 추가** — `insights/index.html`의 `#insightCards` 안에 `.insight-card` 한 장을 복사해 추가합니다. `data-category`에는 `market`(시장·규제 스크랩) / `guide`(청약·대출 가이드) / `column`(실무 칼럼) 중 하나를 지정하고, 카테고리 칩의 숫자(`<span>`)와 첫 배너의 링크를 함께 갱신합니다.
-- **칼럼 본문** — `insights/presale-house-count.html`을 템플릿으로 복사해 파일명을 바꾸고, 헤더·푸터의 상대 경로(`../index.html`, `../assets/styles.css?v=6`, `../assets/insights.js?v=6`)와 canonical·og:url을 새 주소로 맞춥니다.
+- **칼럼 본문** — `insights/presale-house-count.html`을 템플릿으로 복사해 파일명을 바꾸고, 헤더·푸터의 상대 경로(`../index.html`, `../assets/styles.css?v=7`, `../assets/insights.js?v=7`)와 canonical·og:url을 새 주소로 맞춥니다.
 - 목록 페이지는 `.insight-card`의 `data-category`를 읽어 필터링하므로(`assets/insights.js`), 카드를 추가하기만 하면 필터 칩에 자동 반영됩니다.
 - 각 글은 발행일·기준일과 근거 법령(조문·시행일)을 본문 하단에 명시하고, 마지막 `#apply`(메인 1:1 상담 창구) 링크를 연결합니다.
 
