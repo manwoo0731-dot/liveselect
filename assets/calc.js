@@ -115,8 +115,8 @@
   function bindMoneyInputs() {
     $$('.money-input').forEach(function (input) {
       input.addEventListener('focus', function () {
-        var v = parseMoney(input.value);
-        input.value = v ? String(v) : '';
+        /* 전체 선택: 새 금액을 바로 덮어써 입력할 수 있게 (억·만 단위 입력도 가능) */
+        try { input.select(); } catch (e) { /* ignore */ }
       });
       input.addEventListener('blur', function () {
         var v = parseMoney(input.value);

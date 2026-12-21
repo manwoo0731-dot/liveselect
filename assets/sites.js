@@ -411,6 +411,12 @@
   }
 
   function goApply(chipId) {
+    var form = $('#vipForm');
+    var success = $('#formSuccess');
+    if (form && success && form.hidden && !success.hidden) {
+      var reset = $('#resetForm');
+      if (reset) reset.click();
+    }
     var chip = chipId ? document.getElementById('chip-' + chipId) : null;
     if (chip) chip.checked = true;
     var apply = $('#apply');
