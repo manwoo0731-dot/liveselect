@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>리브셀렉트 LIVESELECT — 실거주 아파트 큐레이션 · 세금·수수료 계산기</title>
+<meta name="description" content="리브셀렉트(LIVESELECT) — 집은 Buy가 아니라 Live. 실거주·선착순 분양 조건·세금·수수료까지 한눈에 비교하는 아파트 큐레이션 포털. 취득세·양도세·중개수수료·분양권 전매 실수령액 계산기와 아파트 입주 원스탑 준비 체크리스트를 제공합니다.">
+<meta name="theme-color" content="#162642">
+<meta property="og:type" content="website">
+<meta property="og:title" content="리브셀렉트 LIVESELECT — 실거주 아파트 큐레이션">
+<meta property="og:description" content="집은 Buy(사는 것)가 아니라 Live(사는 것)입니다. 실거주·선착순 분양 조건·세금·수수료까지 한눈에 비교하는 아파트 큐레이션 포털.">
+<meta property="og:url" content="https://manwoo0731-dot.github.io/liveselect/">
+<meta property="og:image" content="https://manwoo0731-dot.github.io/liveselect/images/og-liveselect.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://manwoo0731-dot.github.io/liveselect/">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23162642'/%3E%3Cpath d='M14 31l18-15 18 15M19 29v20h26V29' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M25 40h4l3-6 4 10 3-6h4' fill='none' stroke='%232f8fe0' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://manwoo0731-dot.github.io/liveselect/#website","name":"리브셀렉트 LIVESELECT","alternateName":["리브셀렉트","LIVESELECT"],"url":"https://manwoo0731-dot.github.io/liveselect/","inLanguage":"ko-KR","description":"실거주·선착순 분양 조건·세금·수수료까지 한눈에 비교하는 아파트 큐레이션 포털입니다."},
+{"@type":"Organization","@id":"https://manwoo0731-dot.github.io/liveselect/#organization","name":"리브셀렉트 LIVESELECT","url":"https://manwoo0731-dot.github.io/liveselect/"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"리브셀렉트는 어떤 서비스인가요?","acceptedAnswer":{"@type":"Answer","text":"실거주·선착순 분양 조건·세금·수수료까지 한눈에 비교하는 아파트 큐레이션 포털입니다. 현재 파크레스트 해남을 첫 현장으로 등록했고, 추가 아파트·미분양 현장을 순차적으로 업데이트합니다."}},
+{"@type":"Question","name":"세금·수수료 계산 결과는 실제 금액과 같나요?","acceptedAnswer":{"@type":"Answer","text":"2026년 12월 현행 지방세법·소득세법·공인중개사법 시행규칙을 기준으로 한 모의 계산 참고치입니다. 실제 세액과 수수료는 조건과 증빙에 따라 달라질 수 있으므로 위택스·홈택스·세무사·공인중개사를 통해 확인하시기 바랍니다."}},
+{"@type":"Question","name":"리브셀렉트는 분양 계약의 당사자인가요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 정보 제공 목적의 비교·큐레이션 서비스이며 분양 권유 및 계약의 당사자가 아닙니다. 분양가·계약 조건은 사업 주체의 공식 공고와 상담으로 확인하시기 바랍니다."}}
+]}]}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<!-- =====================================================================
+     HEADER
+     ===================================================================== -->
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner container">
+    <a class="brand" href="index.html" aria-label="리브셀렉트 홈">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.2 12 4.5l8 6.7"/><path d="M6.4 10v9.2h11.2V10"/><path d="M9 15.6h1.6l1.1-2.4 1.6 4.2 1.2-2.4H15"/></svg>
+      </span>
+      <span class="brand__text">
+        <span class="brand__name">리브셀렉트</span>
+        <span class="brand__sub">LIVESELECT</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="주요 메뉴">
+      <a class="nav__link" href="#calculators">세금·수수료 계산기</a>
+      <a class="nav__link" href="#projects">현장</a>
+      <a class="nav__link" href="#movein">입주 체크리스트</a>
+      <a class="nav__link" href="#apply">상담 신청</a>
+      <a class="nav__link nav__hs" href="https://highselect.co.kr/" target="_blank" rel="noopener">30억+ 하이엔드 비교 · HIGHSELECT <i aria-hidden="true">↗</i></a>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="hs-link" href="https://highselect.co.kr/" target="_blank" rel="noopener">30억+ 하이엔드 비교 <b>HIGHSELECT</b> <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--sky header-cta" href="calculators.html">계산기 열기</a>
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="primaryNav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- =====================================================================
+     HERO
+     ===================================================================== -->
+<section class="hero" id="top" aria-labelledby="heroTitle">
+  <div class="hero__inner container">
+    <div class="hero__copy">
+      <p class="hero__tag">LIVESELECT · 실거주 아파트 큐레이션</p>
+      <h1 class="hero__title" id="heroTitle">집은 Buy(사는 것)가 아니라<br><em>Live(사는 것)</em>입니다.</h1>
+      <p class="hero__lead">실거주·선착순 분양 조건·세금·수수료까지 한눈에 비교하는 <strong>아파트 큐레이션 포털</strong>. 사기 전에 확인해야 할 숫자를 계산기로 바로 뽑아보고, 등록 현장의 조건을 한곳에서 비교하세요.</p>
+      <div class="hero__cta">
+        <a class="btn btn--navy btn--lg" href="calculators.html">세금·수수료 계산기 <span class="btn__arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn--outline btn--lg" href="#projects">등록 현장 보기</a>
+      </div>
+      <ul class="hero__meta">
+        <li>자료 기준일 2026.12.21</li>
+        <li>공개 자료·공식 공급안내 정리</li>
+        <li>최종 조건은 공식 공고 확인</li>
+      </ul>
+    </div>
+
+    <aside class="qcalc" aria-label="바로 계산해 보기">
+      <div class="qcalc__head">
+        <h2 class="qcalc__title">바로 계산해 보기</h2>
+        <p class="qcalc__sub">분양 전에 꼭 확인해야 할 숫자 4가지를 즉시 계산합니다.</p>
+      </div>
+      <div class="qcalc__list">
+        <a class="qcalc__item" href="calculators.html#acq">
+          <span class="qcalc__no" aria-hidden="true">01</span>
+          <span class="qcalc__txt"><span class="qcalc__name">취득세 계산기</span><span class="qcalc__desc">취득세 · 지방교육세 · 농어촌특별세</span></span>
+          <span class="qcalc__arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="qcalc__item" href="calculators.html#transfer">
+          <span class="qcalc__no" aria-hidden="true">02</span>
+          <span class="qcalc__txt"><span class="qcalc__name">양도소득세 계산기</span><span class="qcalc__desc">일반 아파트 · 분양권 단기세율 반영</span></span>
+          <span class="qcalc__arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="qcalc__item" href="calculators.html#broker">
+          <span class="qcalc__no" aria-hidden="true">03</span>
+          <span class="qcalc__txt"><span class="qcalc__name">중개수수료(복비) 계산기</span><span class="qcalc__desc">상한요율 · 한도액 · 부가세 별도</span></span>
+          <span class="qcalc__arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="qcalc__item" href="calculators.html#resale">
+          <span class="qcalc__no" aria-hidden="true">04</span>
+          <span class="qcalc__txt"><span class="qcalc__name">분양권 전매 실수령액</span><span class="qcalc__desc">프리미엄 − 양도세 − 중개수수료</span></span>
+          <span class="qcalc__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+      <p class="qcalc__foot">모의 계산 · 2026년 12월 현행 세법 기준 · 실제 금액은 공식 기관 확인</p>
+    </aside>
+  </div>
+
+  <div class="container">
+    <div class="hero__stats" role="list" aria-label="한눈에 보는 현황">
+      <div class="hero__stat" role="listitem"><b>4종</b><span>세금·수수료 계산기</span></div>
+      <div class="hero__stat" role="listitem"><b>01</b><span>등록 현장 (순차 확대)</span></div>
+      <div class="hero__stat" role="listitem"><b>2026.12.21</b><span>자료 기준일</span></div>
+      <div class="hero__stat" role="listitem"><b>1:1</b><span>상담 신청</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     CALCULATORS
+     ===================================================================== -->
+<section class="section section--white" id="calculators" aria-labelledby="calcTitle">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">세금 · 수수료 계산기</p>
+        <h2 class="section-title" id="calcTitle">분양 전에 꼭 봐야 할 숫자,<br>바로 계산하세요.</h2>
+        <p class="section-desc">취득세, 양도소득세, 중개수수료(복비), 분양권 전매 실수령액까지 — 입력한 조건에 맞춰 클라이언트에서 즉시 계산합니다.</p>
+      </div>
+      <a class="btn btn--navy" href="calculators.html">계산기 전체 열기 <span class="btn__arrow" aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="calc-grid">
+      <a class="calc-card" href="calculators.html#acq">
+        <span class="calc-card__top">
+          <span class="calc-card__no">01</span>
+          <span class="calc-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9.5v10h13v-10"/><path d="M9.5 15.5h5M12 13v5"/></svg>
+          </span>
+        </span>
+        <span class="calc-card__title">취득세 계산기</span>
+        <span class="calc-card__desc">분양가·매수가와 주택 수, 전용면적(85㎡ 이하/초과)을 넣으면 취득세·지방교육세·농어촌특별세를 바로 계산합니다.</span>
+        <span class="calc-card__formula">취득세 + 지방교육세 + 농특세 (85㎡ 초과)</span>
+        <span class="calc-card__more">계산하기 <i aria-hidden="true">→</i></span>
+      </a>
+
+      <a class="calc-card" href="calculators.html#transfer">
+        <span class="calc-card__top">
+          <span class="calc-card__no">02</span>
+          <span class="calc-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M6 15.5 10 11l3 2.5 5-6"/><path d="M15 7.5h3.5V11"/></svg>
+          </span>
+        </span>
+        <span class="calc-card__title">양도소득세 계산기</span>
+        <span class="calc-card__desc">매수가·매도가(또는 프리미엄), 필요경비, 보유기간, 자산구분(일반 아파트·분양권)으로 예상 양도세를 계산합니다.</span>
+        <span class="calc-card__formula">단기 70%·60% 또는 기본세율 6~45% + 지방소득세 10%</span>
+        <span class="calc-card__more">계산하기 <i aria-hidden="true">→</i></span>
+      </a>
+
+      <a class="calc-card" href="calculators.html#broker">
+        <span class="calc-card__top">
+          <span class="calc-card__no">03</span>
+          <span class="calc-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7.5h7M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18h4"/></svg>
+          </span>
+        </span>
+        <span class="calc-card__title">중개수수료(복비) 계산기</span>
+        <span class="calc-card__desc">주택 매매·분양권 전매 거래금액으로 상한요율과 한도액을 적용한 중개보수, 부가세 10%를 계산합니다.</span>
+        <span class="calc-card__formula">거래금액 × 상한요율 (한도액 적용) + 부가세 10%</span>
+        <span class="calc-card__more">계산하기 <i aria-hidden="true">→</i></span>
+      </a>
+
+      <a class="calc-card calc-card--accent" href="calculators.html#resale">
+        <span class="calc-card__top">
+          <span class="calc-card__no">04</span>
+          <span class="calc-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M3.5 10h17"/><path d="M7 14.5h4"/></svg>
+          </span>
+        </span>
+        <span class="calc-card__title">분양권 전매 실수령액</span>
+        <span class="calc-card__desc">프리미엄에서 예상 양도세와 중개수수료를 빼고 최종 실수령액을 한눈에 보여줍니다.</span>
+        <span class="calc-card__formula">프리미엄 − 예상 양도세 − 예상 중개수수료 = 실수령액</span>
+        <span class="calc-card__more">계산하기 <i aria-hidden="true">→</i></span>
+      </a>
+    </div>
+
+    <p class="calc-note"><b>모의 계산 안내</b> — 본 계산기는 2026년 12월 현행 지방세법·소득세법·공인중개사법 시행규칙을 기준으로 한 참고용 추정치입니다. 실제 고지·납부 세액과 중개보수는 취득 조건·증빙·감면 여부에 따라 달라질 수 있으니 위택스·홈택스·세무사·공인중개사를 통해 확인하시기 바랍니다.</p>
+  </div>
+</section>
+
+<!-- =====================================================================
+     PROJECTS (rendered from assets/sites.json)
+     ===================================================================== -->
+<section class="section section--soft" id="projects" aria-labelledby="projectsTitle">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">현장 큐레이션</p>
+        <h2 class="section-title" id="projectsTitle">리브셀렉트 등록 현장</h2>
+        <p class="section-desc">권역과 유형으로 걸러 보고, 카드를 누르면 핵심 스펙과 체크포인트를 확인할 수 있습니다. 등록 현장은 순차적으로 확대됩니다.</p>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <div class="filters" id="regionFilters" role="group" aria-label="권역 필터"></div>
+      <div class="filter-tools">
+        <p class="filter-status" id="filterStatus" aria-live="polite"></p>
+        <label class="sr-only" for="typeFilter">주거 유형 필터</label>
+        <select class="type-select" id="typeFilter">
+          <option value="all">전체 유형</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="cards" id="cardGrid"></div>
+    <div class="cards-empty" id="cardsEmpty">선택한 조건에 맞는 등록 현장이 아직 없습니다. 추가 아파트·미분양 현장은 순차적으로 업데이트됩니다.</div>
+
+    <div class="update-banner">
+      <p class="update-banner__txt"><span class="update-banner__dot" aria-hidden="true"></span><span><b>현장 리스트 업데이트</b> — 추가 아파트·미분양 현장 순차 업데이트 예정</span></p>
+      <a class="btn btn--outline btn--sm" href="#apply">관심 현장 남기기 <span aria-hidden="true">→</span></a>
+    </div>
+
+    <p class="calc-note" style="background:#fff"><b>현장 정보 안내</b> — 본 페이지는 정보 제공 목적의 정리로, 분양 권유 및 계약의 당사자가 아닙니다. 분양가·잔여 세대·계약 조건 등은 사업 주체의 공식 공고와 상담을 통해 확인하시기 바랍니다. 카드 이미지는 사업 주체가 공개한 투시도·조감도로 실제 시공·외관과 다를 수 있습니다.</p>
+  </div>
+</section>
+
+<!-- =====================================================================
+     ABOUT
+     ===================================================================== -->
+<section class="section section--white" id="about" aria-labelledby="aboutTitle">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">리브셀렉트가 비교하는 것</p>
+        <h2 class="section-title" id="aboutTitle">사는 집(Buy)이 아니라<br>사는 삶(Live)의 기준으로.</h2>
+        <p class="section-desc">분양 조건과 세금, 수수료를 한곳에서 정리해 실거주 결정에 필요한 판단 기준을 제공합니다.</p>
+      </div>
+    </div>
+    <div class="feature-grid">
+      <article class="feature">
+        <span class="feature__no" aria-hidden="true">01</span>
+        <div>
+          <h3>실거주 눈높이의 큐레이션</h3>
+          <p>시공·규모·전용면적·입주 시점·학세권 등 실제로 살아보는 기준에서 현장의 스펙과 체크포인트를 정리합니다.</p>
+        </div>
+      </article>
+      <article class="feature">
+        <span class="feature__no" aria-hidden="true">02</span>
+        <div>
+          <h3>선착순·미분양 조건까지 한눈에</h3>
+          <p>공급금액과 납부 조건, 특별·일반공급 규모 등 분양 조건을 카드와 상세 모달에서 비교할 수 있게 구성합니다.</p>
+        </div>
+      </article>
+      <article class="feature">
+        <span class="feature__no" aria-hidden="true">03</span>
+        <div>
+          <h3>세금·수수료까지 숫자로</h3>
+          <p>취득세·양도세·중개수수료·분양권 전매 실수령액 계산기로 계약 전에 확인해야 할 비용을 미리 가늠합니다.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     MOVE-IN ONE-STOP CHECKLIST (9단계)
+     ===================================================================== -->
+<section class="section section--soft" id="movein" aria-labelledby="moveinTitle">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">입주 준비 · 원스탑 체크리스트</p>
+        <h2 class="section-title" id="moveinTitle">아파트 입주,<br>이 순서대로 준비하세요.</h2>
+        <p class="section-desc">대출·잔금 실행부터 인터넷·TV 설치까지 — 실제 입주 타임라인에 맞춘 9가지 필수 준비를 체크리스트로 정리했습니다. 항목을 체크하면 진행률이 이 기기에 저장됩니다.</p>
+      </div>
+      <aside class="movein-progress" aria-label="입주 준비 진행률">
+        <div class="movein-progress__head"><span>내 입주 준비</span><b id="moveinCount">0 / 9</b></div>
+        <div class="movein-progress__bar" id="moveinBarWrap" role="progressbar" aria-label="입주 준비 완료 개수" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0"><span id="moveinBar"></span></div>
+        <div class="movein-progress__foot"><span>체크 상태는 이 기기에만 저장됩니다.</span><button class="movein-reset" type="button" id="moveinReset">초기화</button></div>
+      </aside>
+    </div>
+
+    <ol class="chk-list" id="moveinList" aria-label="아파트 입주 준비 9단계 체크리스트">
+      <li class="chk-item">
+        <label class="chk-item__label">
+          <input class="chk-item__input" type="checkbox" data-chk="1">
+          <span class="chk-item__box" aria-hidden="true"></span>
+          <span class="chk-item__step" aria-hidden="true">01</span>
+          <span class="chk-item__body">
+            <span class="chk-item__top"><strong>대출·잔금 자금 실행</strong><em>입주 2~3개월 전</em></span>
+            <span class="chk-item__desc">잔금 납부일과 대출 실행일을 맞추고, 필요 서류와 한도를 미리 확인해 자금 흐름을 확정합니다.</span>
+          </span>
+        </label>
+      </li>
+      <li class="chk-item">
+        <label class="chk-item__label">
+          <input class="chk-item__input" type="checkbox" data-chk="2">
+          <span class="chk-item__box" aria-hidden="true"></span>
+          <span class="chk-item__step" aria-hidden="true">02</span>
+          <span class="chk-item__body">
+            <span class="chk-item__top"><strong>사전점검 · 하자점검</strong><em>입주 1~2개월 전</em></span>
+            <span class="chk-item__desc">사전점검 일정을 예약하고, 하자 부위를 꼼꼼히 기록해 보수 요청과 재점검까지 챙깁니다.</span>
+          </span>
+        </label>
+      </li>
+      <li class="chk-item">
+        <label class="chk-item__label">
+          <input class="chk-item__input" type="checkbox" data-chk="3">
+          <span class="chk-item__box" aria-hidden="true"></span>
+          <span class="chk-item__step" aria-hidden="true">03</span>
+          <span class="chk-item__body">
+            <span class="chk-item__top"><strong>시스템에어컨 등 가전 옵션</strong><em>입주 1~2개월 전</em></span>
+            <span class="chk-item__desc">시스템에어컨·빌트인 가전 등 옵션 사양과 설치 일정, 추가 설치 공간과 배관을 확인합니다.</span>
+          </span>
+        </label>
+      </li>
+      <li class="chk-item">
+        <label class="chk-item__label">
+          <input class="chk-item__input" type="checkbox" data-chk="4">
+          <span class="chk-item__box" aria-hidden="true"></span>
+          <span class="chk-item__step" aria-hidden="true">04</span>
+          <span class="chk-item__body">
+            <span class="chk-item__top"><strong>부분 인테리어 (중문·냉장고장·조명 등)</strong><em>입주 1개월 전</em></span>
+            <span class="chk-item__desc">중문·냉장고장·조명·붙박이장 등 시공 범위와 공정 일정을 정하고, 관리규약상 허용 여부를 확인합니다.</span>
+          </span>
+        </label>
+      </li>
+      <li class="chk-item">
+        <label class="chk-item__label">
+          <input class="chk-item__input" type="checkbox" data-chk="5">
+          <span class="chk-item__box" aria-hidden="true"></span>
+          <span class="chk-item__step" aria-hidden="true">05</span>
+          <span class="chk-item__body">
+            <span class="chk-item__top"><strong>줄눈 · 베란다 탄성코트 시공</strong><em>입주 2~3주 전</em></span>
+            <span class="chk-item__desc">욕실·주방 줄눈과 베란다 탄성코트 등 마감 시공 시기를 정해 입주 일정과 겹치지 않게 조율합니다.</span>
+          </span>
+        </label>
+      </li>
+      <li class="chk-item">
+        <label class="chk-item__label">
+          <input class="chk-item__input" type="checkbox" data-chk="6">
+          <span class="chk-item__box" aria-hidden="true"></span>
+          <span class="chk-item__step" aria-hidden="true">06</span>
+          <span class="chk-item__body">
+            <span class="chk-item__top"><strong>입주청소</strong><em>입주 2~3일 전</em></span>
+            <span class="chk-item__desc">입주 직전 공사 잔여물과 먼지까지 정리할 수 있도록 입주청소 업체 일정을 예약합니다.</span>
+          </span>
+        </label>
+      </li>
+      <li class="chk-item">
+        <label class="chk-item__label">
+          <input class="chk-item__input" type="checkbox" data-chk="7">
+          <span class="chk-item__box" aria-hidden="true"></span>
+          <span class="chk-item__step" aria-hidden="true">07</span>
+          <span class="chk-item__body">
+            <span class="chk-item__top"><strong>이사</strong><em>입주 지정일 전후</em></span>
+            <span class="chk-item__desc">이사 날짜와 사다리차·엘리베이터 사용 규정을 관리사무소에 확인하고, 전입신고·주소 이전을 준비합니다.</span>
+          </span>
+        </label>
+      </li>
+      <li class="chk-item">
+        <label class="chk-item__label">
+          <input class="chk-item__input" type="checkbox" data-chk="8">
+          <span class="chk-item__box" aria-hidden="true"></span>
+          <span class="chk-item__step" aria-hidden="true">08</span>
+          <span class="chk-item__body">
+            <span class="chk-item__top"><strong>가구 및 커튼·블라인드 설치</strong><em>입주 1주 전 ~ 입주 후</em></span>
+            <span class="chk-item__desc">가구 배송·조립과 커튼·블라인드 실측·설치 일정을 입주 일정에 맞춰 예약합니다.</span>
+          </span>
+        </label>
+      </li>
+      <li class="chk-item">
+        <label class="chk-item__label">
+          <input class="chk-item__input" type="checkbox" data-chk="9">
+          <span class="chk-item__box" aria-hidden="true"></span>
+          <span class="chk-item__step" aria-hidden="true">09</span>
+          <span class="chk-item__body">
+            <span class="chk-item__top"><strong>인터넷·TV 설치</strong><em>입주 1주 전 신청</em></span>
+            <span class="chk-item__desc">통신사 인터넷·TV 설치를 입주 전후로 신청하고, 단지 내 통신 설비와 설치 가능 시간을 확인합니다.</span>
+          </span>
+        </label>
+      </li>
+    </ol>
+    <p class="movein-timing-note">※ 표시된 권장 시점은 단지·시공사·개인 일정에 따라 달라질 수 있습니다.</p>
+
+    <div class="movein-cta">
+      <div class="movein-cta__txt">
+        <p class="movein-cta__eyebrow">ONE-STOP CARE</p>
+        <strong>입주 준비 9가지, 한 번에 챙기고 싶다면?</strong>
+        <p>대출·잔금 실행부터 사전점검·인테리어·입주청소·이사·인터넷 설치까지 — <b>입주 원스탑 패키지 상담 신청</b>으로 항목별 일정과 준비 사항을 함께 점검해 보세요.</p>
+      </div>
+      <div class="movein-cta__action">
+        <button class="btn btn--navy btn--lg" type="button" id="moveinApply">입주 원스탑 패키지 상담 신청 <span class="btn__arrow" aria-hidden="true">→</span></button>
+        <p>상담 폼으로 이동하며 ‘입주 원스탑 패키지 상담’이 자동 선택됩니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     APPLY
+     ===================================================================== -->
+<section class="section section--white" id="apply" aria-labelledby="applyTitle">
+  <div class="container">
+    <div class="apply-grid">
+      <div class="apply-intro">
+        <p class="eyebrow">상담 신청</p>
+        <h2 class="section-title" id="applyTitle">방문 예약 ·<br>1:1 상담 신청</h2>
+        <p>성명과 연락처, 관심 현장을 남겨 주시면 상담 일정을 안내드립니다. 관심 현장은 여러 곳을 함께 선택하셔도 좋습니다.</p>
+
+        <ol class="steps" aria-label="신청 절차">
+          <li><b>01</b><div><strong>현장 선택</strong><span>관심 있는 등록 현장을 복수로 선택합니다.</span></div></li>
+          <li><b>02</b><div><strong>내용 확인</strong><span>성명·연락처와 개인정보 수집·이용 동의를 확인합니다.</span></div></li>
+          <li><b>03</b><div><strong>1:1 상담 안내</strong><span>접수 연결 후 담당자가 확인해 상담 일정을 안내합니다.</span></div></li>
+        </ol>
+
+        <div class="apply-preview">
+          <b>상담 접수 연결 준비 중</b>
+          이 폼은 상담 신청 UI 틀입니다. 현재는 접수 연결 전 단계로, 제출해도 입력 내용이 전송·저장되지 않습니다. 접수 연결(현장·도메인 확정 후)이 완료되면 이 폼으로 바로 신청하실 수 있습니다.
+        </div>
+      </div>
+
+      <div class="form-card">
+        <form class="form" id="vipForm" novalidate>
+          <div class="form__row">
+            <div class="field" id="fieldName">
+              <label class="field__label" for="fName">성명 <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="fName" name="name" placeholder="성함을 입력해 주세요" autocomplete="name" maxlength="20" required aria-required="true" aria-describedby="errName">
+              <p class="field__error" id="errName"></p>
+            </div>
+            <div class="field" id="fieldPhone">
+              <label class="field__label" for="fPhone">연락처 <span class="req" aria-hidden="true">*</span></label>
+              <input type="tel" id="fPhone" name="phone" placeholder="010-0000-0000" autocomplete="tel" inputmode="tel" maxlength="13" required aria-required="true" aria-describedby="errPhone">
+              <p class="field__error" id="errPhone"></p>
+            </div>
+          </div>
+
+          <fieldset class="field">
+            <legend class="field__label">관심 현장 <span class="field__opt">복수 선택 가능</span></legend>
+            <div class="chips" id="projectChips"></div>
+            <p class="chips__hint">선택하지 않으면 ‘상담 희망’으로 접수됩니다.</p>
+          </fieldset>
+
+          <div class="consent-area" id="consentArea">
+            <label class="consent">
+              <input class="consent__input" type="checkbox" id="fConsent" aria-describedby="consentError">
+              <span class="consent__box" aria-hidden="true"></span>
+              <span>개인정보 수집·이용에 동의합니다. <em>(필수)</em></span>
+            </label>
+            <p class="consent__error" id="consentError">개인정보 수집·이용 동의가 필요합니다.</p>
+            <details class="consent__details">
+              <summary>수집 항목 · 이용 목적 보기</summary>
+              <p>수집·이용 항목: 성명, 연락처, 관심 현장 / 이용 목적: 1:1 상담 및 방문 예약 안내 / 보유 기간: 상담 목적 달성 시까지. 동의를 거부할 수 있으나, 거부 시 상담 신청이 제한됩니다.</p>
+            </details>
+          </div>
+
+          <button class="btn btn--navy btn--lg btn--full" type="submit" id="submitBtn">상담 신청하기 <span class="btn__arrow" aria-hidden="true">→</span></button>
+          <p class="form__error" id="formSubmitError" role="alert" hidden></p>
+          <p class="form__demo"><b>안내</b> 입력하신 정보는 1:1 상담 및 방문 예약 연락 목적으로만 사용됩니다.</p>
+        </form>
+
+        <div class="form-success" id="formSuccess" hidden aria-live="polite">
+          <div class="success__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><path d="M12 7.5h.01"/></svg>
+          </div>
+          <h3 class="success__title" id="successTitle" tabindex="-1">입력하신 내용을 확인했습니다.</h3>
+          <p class="success__desc">현재 리브셀렉트는 상담 접수 연결을 준비 중이어서, 입력하신 내용은 <strong>전송·저장되지 않았습니다</strong>. 접수 연결이 완료되면 이 폼으로 바로 상담을 신청하실 수 있습니다.</p>
+          <dl class="success__summary" id="successSummary"></dl>
+          <p class="success__note">빠른 상담이 필요하시면 관심 현장의 공식 홈페이지를 확인해 주세요.</p>
+          <button class="btn btn--outline" type="button" id="resetForm">다시 작성하기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     FAQ
+     ===================================================================== -->
+<section class="section section--soft" id="faq" aria-labelledby="faqTitle">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">자주 묻는 질문</p>
+        <h2 class="section-title" id="faqTitle">리브셀렉트 자주 묻는 질문</h2>
+        <p class="section-desc">사이트 이용과 세금·수수료 계산, 상담 신청에 대해 자주 묻는 내용을 정리했습니다.</p>
+      </div>
+    </div>
+    <div class="faq-grid">
+      <details class="faq-item" open>
+        <summary><span>리브셀렉트는 어떤 서비스인가요?</span></summary>
+        <div class="faq-item__a"><p>실거주·선착순 분양 조건·세금·수수료까지 한눈에 비교하는 아파트 큐레이션 포털입니다. 현재 파크레스트 해남을 첫 현장으로 등록했고, 추가 아파트·미분양 현장을 순차적으로 업데이트합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span>세금·수수료 계산 결과는 실제 금액과 같나요?</span></summary>
+        <div class="faq-item__a"><p>2026년 12월 현행 지방세법·소득세법·공인중개사법 시행규칙을 기준으로 한 모의 계산 참고치입니다. 실제 세액과 수수료는 취득 조건·증빙·감면 여부에 따라 달라질 수 있으므로 위택스·홈택스·세무사·공인중개사를 통해 확인하시기 바랍니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span>현장은 어떻게 추가되나요?</span></summary>
+        <div class="faq-item__a"><p>새 아파트·미분양 현장을 정리해 순차적으로 등록합니다. 등록된 현장은 권역·유형 필터와 상세 모달에서 스펙·공급 조건·체크포인트를 확인할 수 있습니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span>1:1 상담은 어떻게 신청하나요?</span></summary>
+        <div class="faq-item__a"><p>하단의 상담 신청 폼에서 성명·연락처·관심 현장을 입력합니다. 현재 접수 연결을 준비 중이며, 연결 완료 후 담당자가 확인해 상담 일정을 안내드립니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span>리브셀렉트는 분양 계약의 당사자인가요?</span></summary>
+        <div class="faq-item__a"><p>아닙니다. 정보 제공 목적의 비교·큐레이션 서비스이며 분양 권유 및 계약의 당사자가 아닙니다. 분양가·계약 조건은 사업 주체의 공식 공고와 상담으로 확인하시기 바랍니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span>입주 원스탑 패키지 상담은 무엇인가요?</span></summary>
+        <div class="faq-item__a"><p>대출·잔금 실행, 사전점검, 가전 옵션, 부분 인테리어, 줄눈·탄성코트, 입주청소, 이사, 가구·커튼·블라인드, 인터넷·TV 설치까지 입주 준비 9가지를 한 번에 점검하는 상담입니다. 상단 체크리스트의 ‘입주 원스탑 패키지 상담 신청’ 버튼을 누르면 상담 폼으로 이동하며 해당 항목이 자동 선택됩니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span>하이셀렉트와는 어떤 관계인가요?</span></summary>
+        <div class="faq-item__a"><p>리브셀렉트는 일반 아파트·실거주·미분양 조건을 다루는 큐레이션 포털이고, 하이셀렉트(HIGHSELECT)는 서울 핵심 입지 30억+ 하이엔드 분양을 비교하는 자매 서비스입니다. 헤더·푸터의 <a href="https://highselect.co.kr/" target="_blank" rel="noopener" style="color:var(--sky-700);font-weight:700">HIGHSELECT ↗</a> 링크에서 확인할 수 있습니다.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =====================================================================
+     FOOTER
+     ===================================================================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="리브셀렉트 홈">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.2 12 4.5l8 6.7"/><path d="M6.4 10v9.2h11.2V10"/><path d="M9 15.6h1.6l1.1-2.4 1.6 4.2 1.2-2.4H15"/></svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">리브셀렉트</span>
+            <span class="brand__sub">LIVESELECT</span>
+          </span>
+        </a>
+        <p class="footer-desc">집은 Buy(사는 것)가 아니라 Live(사는 것)입니다.<br>실거주·선착순 분양 조건·세금·수수료까지 한눈에 비교하는 아파트 큐레이션 포털.</p>
+      </div>
+      <div class="footer-col">
+        <h3>계산기</h3>
+        <ul>
+          <li><a href="calculators.html#acq">취득세 계산기</a></li>
+          <li><a href="calculators.html#transfer">양도소득세 계산기</a></li>
+          <li><a href="calculators.html#broker">중개수수료 계산기</a></li>
+          <li><a href="calculators.html#resale">분양권 전매 실수령액</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>둘러보기</h3>
+        <ul>
+          <li><a href="index.html#projects">등록 현장</a></li>
+          <li><a href="index.html#movein">입주 원스탑 체크리스트</a></li>
+          <li><a href="index.html#about">리브셀렉트 소개</a></li>
+          <li><a href="index.html#apply">상담 신청</a></li>
+          <li><a href="index.html#faq">자주 묻는 질문</a></li>
+        </ul>
+      </div>
+      <a class="footer-hs" href="https://highselect.co.kr/" target="_blank" rel="noopener">
+        <small>SISTER SERVICE</small>
+        <strong>30억+ 하이엔드 비교 → HIGHSELECT <span aria-hidden="true">↗</span></strong>
+        <span>서울 핵심 입지 하이엔드 분양 비교는 하이셀렉트에서 확인하세요.</span>
+      </a>
+    </div>
+    <div class="footer-legal">
+      <p><b>안내</b> 본 사이트는 정보 제공 목적의 아파트 큐레이션 포털이며, 분양 권유 및 계약의 당사자가 아닙니다. 분양가·잔여 세대·계약 조건은 사업 주체의 공식 공고와 상담으로 확인하시기 바랍니다.</p>
+      <p><b>모의 계산</b> 세금·수수료 계산기는 2026년 12월 현행 지방세법·소득세법·공인중개사법 시행규칙을 기준으로 한 참고용 추정치로, 실제 고지·납부 금액과 다를 수 있습니다.</p>
+      <p>현장 이미지는 사업 주체가 공개한 투시도·조감도로 실제 시공·외관과 다를 수 있습니다. 자료 기준일 2026.12.21.</p>
+      <p class="footer-copy">© 2026 LIVESELECT. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- =====================================================================
+     DETAIL MODAL
+     ===================================================================== -->
+<div class="modal" id="detailModal" hidden>
+  <div class="modal__backdrop" data-close="modal"></div>
+  <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+    <button class="modal__close" type="button" data-close="modal" aria-label="상세 닫기">×</button>
+    <div class="modal__art" id="modalArt" aria-hidden="true"></div>
+    <div class="modal__body">
+      <p class="modal__eyebrow" id="modalEyebrow"></p>
+      <h2 class="modal__title" id="modalTitle"></h2>
+      <p class="modal__en" id="modalEn"></p>
+      <p class="modal__summary" id="modalSummary"></p>
+
+      <h3 class="modal__h">핵심 스펙</h3>
+      <dl class="modal__specs" id="modalSpecs"></dl>
+
+      <h3 class="modal__h">체크포인트</h3>
+      <ul class="modal__points" id="modalPoints"></ul>
+
+      <p class="modal__note" id="modalNote"></p>
+
+      <div class="modal__actions">
+        <button class="btn btn--navy" type="button" id="modalApply">방문 예약 · 1:1 상담 신청 <span class="btn__arrow" aria-hidden="true">→</span></button>
+        <a class="btn btn--outline" id="modalSite" href="#" target="_blank" rel="noopener" hidden>공식 홈페이지 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/sites.js"></script>
+<script src="assets/movein.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+# robots.txt for https://manwoo0731-dot.github.io/liveselect/
+User-agent: *
+Allow: /
+
+# 검색엔진 크롤러
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+# AI 검색·답변 크롤러
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://manwoo0731-dot.github.io/liveselect/sitemap.xml

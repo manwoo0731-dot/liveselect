@@ -1,0 +1,29 @@
+# 리브셀렉트 LIVESELECT
+
+> 집은 Buy(사는 것)가 아니라 Live(사는 것)입니다. 실거주·선착순 분양 조건·세금·수수료까지 한눈에 비교하는 아파트 큐레이션 포털입니다.
+
+## 주요 페이지
+- 홈: https://manwoo0731-dot.github.io/liveselect/
+- 세금·수수료 계산기: https://manwoo0731-dot.github.io/liveselect/calculators.html
+  - 취득세 계산기: https://manwoo0731-dot.github.io/liveselect/calculators.html#acq
+  - 양도소득세 계산기: https://manwoo0731-dot.github.io/liveselect/calculators.html#transfer
+  - 중개수수료(복비) 계산기: https://manwoo0731-dot.github.io/liveselect/calculators.html#broker
+  - 분양권 전매 실수령액: https://manwoo0731-dot.github.io/liveselect/calculators.html#resale
+- 현장 데이터(JSON): https://manwoo0731-dot.github.io/liveselect/assets/sites.json
+
+## 서비스 요약
+- 실거주 관점의 아파트·미분양 현장 큐레이션 (권역·유형 필터, 상세 모달)
+- 세금·수수료 계산기 4종 (2026년 12월 현행 지방세법·소득세법·공인중개사법 시행규칙 기준, 모의 계산)
+- 아파트 입주 원스탑 준비 체크리스트 9단계 (대출·잔금 → 사전점검 → 가전 옵션 → 부분 인테리어 → 줄눈·탄성코트 → 입주청소 → 이사 → 가구·커튼 → 인터넷·TV)
+- 1:1 상담 신청 폼 (현재 접수 연결 준비 중)
+
+## 등록 현장
+- 파크레스트 해남 (전남 해남) — 공식 홈페이지: https://parkresthaenam.co.kr/
+
+## 자매 서비스
+- 하이셀렉트 HIGHSELECT (서울 30억+ 하이엔드 분양 비교): https://highselect.co.kr/
+
+## 안내
+- 본 사이트는 정보 제공 목적의 비교·큐레이션 서비스이며 분양 권유 및 계약의 당사자가 아닙니다.
+- 세금·수수료 계산 결과는 참고용 모의 계산으로, 실제 금액은 위택스·홈택스·세무사·공인중개사 확인이 필요합니다.
+- 자료 기준일: 2026-12-21
