@@ -5,8 +5,8 @@
 (function () {
   'use strict';
 
-  /* 상담 폼 접수 연결 URL (Google Apps Script 웹앱 등). 비어 있으면 '접수 연결 준비 중' 안내만 표시됩니다. */
-  var FORM_ENDPOINT = '';
+  /* 상담 폼 접수 URL — 리브셀렉트 전용 Google 시트·알림 메일을 처리하는 Apps Script 웹앱(/exec) */
+  var FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyOmIQpN19mJtMIjHLaMBnqm0XrNfh3IjQ9zM_VWbMSoSoQpUgeCfOLRFGa0KutkOGqRQ/exec';
   var DATA_URL = 'assets/sites.json';
 
   var $ = function (sel, ctx) { return (ctx || document).querySelector(sel); };
@@ -390,7 +390,7 @@
   }
 
   /* -------------------------------------------------------------------
-     Apply form (UI template; connects when FORM_ENDPOINT is set)
+     Apply form (posts to the Google Apps Script web app at FORM_ENDPOINT)
      ------------------------------------------------------------------- */
   var EXTRA_INTERESTS = [
     { id: 'recommend', name: '현장·미분양 추천', note: '' }
@@ -512,17 +512,26 @@
         success.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }
 
-      if (!FORM_ENDPOINT) { showSuccess(); return; }
+      if (!FORM_ENDPOINT) {
+        if (submitError) { submitError.textContent = '접수 연결이 원활하지 않습니다. 잠시 후 다시 시도해 주세요.'; submitError.hidden = false; }
+        return;
+      }
 
       var btn = $('#submitBtn');
+      if (btn.disabled) return;
       btn.disabled = true;
       btn.textContent = '접수 중…';
-      var fd = new FormData();
-      fd.append('name', nameVal);
-      fd.append('phone', phoneVal);
-      fd.append('projects', picks.length ? picks.join(', ') : '상담 희망');
-      fd.append('page', 'liveselect');
-      fetch(FORM_ENDPOINT, { method: 'POST', mode: 'no-cors', body: fd })
+      /* Apps Script 웹앱은 form-urlencoded 본문(또는 JSON)을 읽는다.
+         URLSearchParams는 CORS 단순 요청(Content-Type: application/x-www-form-urlencoded)이라 no-cors로도 그대로 전송된다. */
+      var body = new URLSearchParams();
+      body.append('name', nameVal);
+      body.append('phone', phoneVal);
+      body.append('projects', picks.length ? picks.join(', ') : '상담 희망');
+      body.append('page', 'liveselect');
+      body.append('referrer', document.referrer || '');
+      body.append('pageUrl', window.location.href);
+      body.append('userAgent', navigator.userAgent);
+      fetch(FORM_ENDPOINT, { method: 'POST', mode: 'no-cors', body: body })
         .then(function () { btn.disabled = false; btn.innerHTML = '상담 신청하기 <span class="btn__arrow" aria-hidden="true">→</span>'; showSuccess(); })
         .catch(function () {
           btn.disabled = false;

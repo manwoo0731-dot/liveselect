@@ -94,9 +94,9 @@ robots.txt / sitemap.xml / llms.txt
 - **가족·부부 증여** — 증여계약서 작성 → 시·군·구청 검인 → 중도금 대출 채무승계(부담부증여 여부 확인) → 시행사·신탁사 명의변경 → 증여세 신고(3개월 이내, 부담부증여 시 양도세 2개월 이내 별도 신고)
 - 현장·시행사·은행별로 필요 서류(인감증명서, 신분증 등) 및 일정이 다를 수 있어 사전 확인 안내를 함께 표시합니다.
 
-## 상담 폼 연결 (추후)
+## 상담 폼 연결 (Google Sheets · Apps Script)
 
-`assets/sites.js` 상단의 `FORM_ENDPOINT`에 Google Apps Script 웹앱 URL 등을 넣으면 상담 신청 폼이 실제 접수됩니다. 비어 있으면 제출 시 “입력 내용이 전송·저장되지 않았습니다” 안내만 표시됩니다. 상담 폼 칩은 상담 항목(현장·미분양 추천)과 등록 현장으로 구성됩니다. `index.html?interest=recommend#apply`처럼 이동하면 해당 `#chip-{id}` 칩이 자동 선택됩니다.
+`assets/sites.js` 상단의 `FORM_ENDPOINT`는 리브셀렉트 전용 Google 시트의 `상담접수` 탭에 행을 추가하고 `manwoo05@naver.com`으로 알림 메일을 보내는 Apps Script 웹앱(`/exec`)입니다. 상담 신청 폼은 `name`·`phone`·`projects`(관심 항목)·`referrer`·`pageUrl`·`userAgent`를 `URLSearchParams` 본문으로 `fetch(..., { method: 'POST', mode: 'no-cors' })` 전송하고, 성공 시 “상담 신청이 접수되었습니다.” 안내를 표시합니다. 상담 폼 칩은 상담 항목(현장·미분양 추천)과 등록 현장으로 구성됩니다. `index.html?interest=recommend#apply`처럼 이동하면 해당 `#chip-{id}` 칩이 자동 선택됩니다.
 
 ## 커스텀 도메인 연결 (`liveselect.co.kr`)
 
@@ -107,7 +107,7 @@ robots.txt / sitemap.xml / llms.txt
 
 ## 정적 자산 캐시 버전
 
-- `assets/styles.css?v=9`, `assets/sites.js?v=8`, `assets/calc.js?v=7`, `assets/cheongyak.js?v=1`, `assets/movein.js?v=8`, `assets/insights.js?v=7` — JS/CSS를 수정하면 모든 HTML에서 해당 `?v=` 숫자를 함께 올립니다.
+- `assets/styles.css?v=9`, `assets/sites.js?v=9`, `assets/calc.js?v=7`, `assets/cheongyak.js?v=1`, `assets/movein.js?v=8`, `assets/insights.js?v=7` — JS/CSS를 수정하면 모든 HTML에서 해당 `?v=` 숫자를 함께 올립니다.
 
 ## 배포
 
