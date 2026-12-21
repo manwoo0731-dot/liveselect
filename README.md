@@ -11,12 +11,12 @@
 ```
 index.html              메인 v2 — 현장 고르기 중심 (히어로 · 현장 목록 · 보조 도구 띠 · 1:1 주거·청약·대출 상담 창구 · FAQ)
 calculators.html        세금·수수료 계산기 4종 (탭 UI, #acq / #transfer / #broker / #resale · 안내 박스는 details 접힘)
-movein.html             입주 9단계 원스탑 체크리스트 (localStorage 저장 · 패키지 상담 연결)
+movein.html             입주 9단계 체크리스트 (준비 순서 가이드 · localStorage 저장)
 assets/styles.css       공통 스타일 (네이비 #162642 · 화이트 · 스카이블루 / Pretendard · Noto Sans KR)
 assets/sites.json       현장 목록 데이터 (카드 · 권역 필터 · 상세 모달 · 상담 폼 칩의 단일 소스)
 assets/sites.js         sites.json 렌더링 · 필터 · 모달 · 상담 폼 검증
 assets/calc.js          계산기 4종 로직 (클라이언트 전용, 입력값 전송 없음)
-assets/movein.js        입주 원스탑 체크리스트 (localStorage 저장 · 패키지 상담 연결)
+assets/movein.js        입주 9단계 체크리스트 (localStorage 저장)
 images/                 현장 이미지 · OG 이미지
 robots.txt / sitemap.xml / llms.txt
 ```
@@ -66,7 +66,7 @@ robots.txt / sitemap.xml / llms.txt
 
 ## 상담 폼 연결 (추후)
 
-`assets/sites.js` 상단의 `FORM_ENDPOINT`에 Google Apps Script 웹앱 URL 등을 넣으면 상담 신청 폼이 실제 접수됩니다. 비어 있으면 제출 시 “입력 내용이 전송·저장되지 않았습니다” 안내만 표시됩니다. 상담 폼 칩은 상담 항목(현장·미분양 추천, 주담대·대출 규제 상담, 청약 자격·일정 상담, 입주 원스탑 패키지)과 등록 현장으로 구성되며, `movein.html`의 패키지 상담 버튼은 `index.html?interest=package#apply`로 이동해 `#chip-package`를 자동 선택합니다.
+`assets/sites.js` 상단의 `FORM_ENDPOINT`에 Google Apps Script 웹앱 URL 등을 넣으면 상담 신청 폼이 실제 접수됩니다. 비어 있으면 제출 시 “입력 내용이 전송·저장되지 않았습니다” 안내만 표시됩니다. 상담 폼 칩은 상담 항목(현장·미분양 추천, 주담대·대출 규제 상담, 청약 자격·일정 상담)과 등록 현장으로 구성됩니다. `index.html?interest=loan#apply`처럼 이동하면 해당 `#chip-{id}` 칩이 자동 선택됩니다.
 
 ## 커스텀 도메인 연결 (도메인 확정 후)
 

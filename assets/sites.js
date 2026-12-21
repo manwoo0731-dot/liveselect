@@ -78,7 +78,7 @@
     renderFilter();
     bindForm();
 
-    /* movein.html 등에서 index.html?interest=package#apply 로 이동한 경우 해당 칩 자동 선택 */
+    /* index.html?interest=loan#apply 처럼 이동한 경우 해당 상담 칩 자동 선택 */
     var m = /[?&]interest=([^&]+)/.exec(window.location.search);
     if (m) {
       var key = decodeURIComponent(m[1]);
@@ -395,8 +395,7 @@
   var EXTRA_INTERESTS = [
     { id: 'recommend', name: '현장·미분양 추천', note: '' },
     { id: 'loan', name: '주담대·대출 규제 상담', note: '' },
-    { id: 'cheongyak', name: '청약 자격·일정 상담', note: '' },
-    { id: 'package', name: '입주 원스탑 패키지', note: '입주 9종' }
+    { id: 'cheongyak', name: '청약 자격·일정 상담', note: '' }
   ];
 
   function renderChips() {
@@ -546,7 +545,7 @@
       });
     }
 
-    /* 외부(입주 체크리스트 등)에서 상담 폼으로 연결할 수 있게 노출 */
+    /* 외부에서 상담 폼 칩으로 연결할 수 있게 노출 */
     window.LIVESELECT_goApply = goApply;
   }
 
