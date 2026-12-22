@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /jeil-gwangju-foredu/
+
+Sitemap: https://liveselect.co.kr/sitemap.xml
