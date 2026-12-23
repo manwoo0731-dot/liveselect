@@ -32,9 +32,8 @@
   var floatClose = $('#floatClose'), floatBar = $('#floatBar');
   if (floatClose && floatBar) {
     floatClose.addEventListener('click', function () {
-      floatBar.style.transition = 'opacity .25s, transform .25s';
+      floatBar.style.transition = 'opacity .25s';
       floatBar.style.opacity = '0';
-      floatBar.style.transform = 'translate(-50%, 10px)';
       window.setTimeout(function () { floatBar.hidden = true; }, 260);
     });
   }
